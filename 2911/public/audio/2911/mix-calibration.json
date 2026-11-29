@@ -1,0 +1,14 @@
+{
+  "targetMusicBelowVoiceDb": -24,
+  "safetyHeadroomDb": 6,
+  "sourceBedTargetDb": -30,
+  "musicVolume": 0.09246,
+  "voiceVolume": 0.82,
+  "duckFactor": 0.65,
+  "activeVoiceRms": 0.1734974976766133,
+  "rawMusicMonoRms": 0.07485852574236307,
+  "method": "Active speech 50ms RMS, caption ducking and 6 dB headroom checked against the actual mono/stereo render.",
+  "musicOrigin": "Original procedural synthesis, no third-party recordings or samples.",
+  "musicBpm": 108,
+  "musicSha256": "f9a14239723c95b8e30b14d4bd59a3ef299b6ee4896fe7394d7d15810694bf6a"
+}
