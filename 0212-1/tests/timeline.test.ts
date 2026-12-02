@@ -78,7 +78,9 @@ test('0212-1: voice is the requested female Northern VieNeu preset and phonetics
   assert.ok(manifest.presetDescription.includes('Bắc'));
   assert.equal(manifest.voiceAlias,'female_north');
   assert.ok(manifest.engine.includes('VieNeu'));
-  assert.equal(manifest.pronunciations['ROE'],'rô i');
+  assert.equal(manifest.pronunciations['Warren Buffett'],'Wa Ren Búp Phét');
+  assert.equal(manifest.pronunciations['VNM'],'Vê Nờ Mờ');
+  assert.equal(manifest.pronunciations['ROE'],'Rờ o e');
   assert.equal(manifest.pronunciations['P/E'],'pê e');
   const display=defaultProps.timing.recording.scenes.map(scene => scene.text).join(' ');
   assert.ok(display.includes('ROE'));
@@ -99,4 +101,11 @@ test('0212-1: Buffett portrait provenance is bundled and the file matches its re
   const bytes=readFileSync(new URL('../public/images/warren-buffett.jpg',import.meta.url));
   assert.equal(createHash('sha256').update(bytes).digest('hex'),photo.sha256);
   assert.equal(defaultProps.images.buffett,photo.file);
+});
+
+test('0212-1: the rendered voice source matches the user-approved pronunciation-v3 MP3', () => {
+  const approval=JSON.parse(readFileSync(new URL('../src/data/approved-voice.json',import.meta.url),'utf8'));
+  assert.equal(approval.approved,true);
+  assert.equal(createHash('sha256').update(source()).digest('hex'),approval.sourceSha256);
+  assert.equal(defaultProps.timing.recording.sourceSha256,approval.sourceSha256);
 });

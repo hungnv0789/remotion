@@ -1,6 +1,6 @@
 # 0212-1 · Lọc cổ phiếu theo phong cách Warren Buffett
 
-Remotion độc lập, **1080 × 1920, 30 fps**, Financial News / Motion Graphics, nền tím nhạt #F8F3FD và accent #8229e3. Có 8 cảnh, 21 bố cục nội dung, 26 cue phụ đề; thời lượng theo voice-over thực tế.
+Remotion độc lập, **1080 × 1920, 30 fps**, Financial News / Motion Graphics, nền tím nhạt #F8F3FD và accent #8229e3. Có 8 cảnh, 21 bố cục nội dung, 24 cue phụ đề; thời lượng theo voice-over thực tế.
 
 Giọng **Ngọc Huyền**, nữ miền Bắc (`female_north`), tạo bằng **VieNeu-TTS v3 Turbo / ONNX CPU**. Nhạc Financial News Cinematic/electronic tự tổng hợp, nhỏ hơn giọng, không dùng sample bên thứ ba.
 
@@ -60,10 +60,14 @@ npm run render
 .venv-align/bin/python scripts/package-source.py
 ```
 
-Đổi lời/giọng cần tạo voice, nhận dạng và căn lại, sau đó rà anchor. Cache TTS tại `out/tts-cache/`; xóa đoạn tương ứng khi thay engine/settings. Các đoạn cùng preset ghép thành một MP3, phát 1× trong Remotion. VNM phiên âm “vê nờ mờ” để rõ chữ N.
+Đổi lời/giọng cần tạo voice, nhận dạng và căn lại, sau đó rà anchor. Cache TTS tại `out/tts-cache/`; xóa đoạn tương ứng khi thay engine/settings. Các đoạn cùng preset ghép thành một MP3, phát 1× trong Remotion. Phiên âm đã duyệt: Warren Buffett → “Wa Ren Búp Phét”, ROE → “Rờ o e”, VNM → “Vê Nờ Mờ”.
 
 ## Sản phẩm và kiểm tra
 
 `0212-1.mp3`: voice đầy đủ chưa trộn nhạc. `out/0212-1.mp4`, `out/0212-1.srt`, `out/0212-1-mix.mp3`, `out/0212-1-source.zip`.
 
-12 test kiểm tra hash voice, timeline, toàn bộ từ caption, anchor, mức nhạc, preset nữ miền Bắc, dấu điều kiện, nhóm mã và ảnh. `verify-media.py` kiểm tra codec, kích thước, fps, số frame, đồng bộ nguồn, mức nền từng cảnh và peak trên MP4. Xem `PRODUCTION.md`, `out/audio-verification-0212-1.json`, `out/timing-report-0212-1.json`, `out/render-review.jpg`.
+13 test kiểm tra hash voice, timeline, toàn bộ từ caption, anchor, mức nhạc, preset nữ miền Bắc, dấu điều kiện, nhóm mã và ảnh. `verify-media.py` kiểm tra codec, kích thước, fps, số frame, đồng bộ nguồn, mức nền từng cảnh và peak trên MP4. Xem `PRODUCTION.md`, `out/audio-verification-0212-1.json`, `out/timing-report-0212-1.json`, `out/render-review.jpg`.
+
+## Bản giọng đã duyệt pronunciation-v3
+
+Video cập nhật dùng đúng MP3 đã duyệt `out/0212-1-pronunciation-v3.mp3`; hash nguồn và phiên âm lưu trong `src/data/approved-voice.json`. File MP3 gốc ở thư mục dự án và bản trong `public/audio/0212-1/` được đối chiếu byte. Dựng lại từ assets hiện tại không cần chạy TTS. Khi chủ động tạo giọng khác, cần duyệt lại, cập nhật dữ liệu chấp thuận rồi căn lời lại trước khi render.

@@ -1,91 +1,81 @@
 {
   "model": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
-  "sourceSha256": "75a6e0c97db65db0a1f0a4615ea242cb4e9ee3ea65465a9f8044357ec161e620",
-  "duration": 66.64675,
+  "sourceSha256": "a1989caf21559c869c671f705e98a0c41b605adddf335c5c90bb279800d93c51",
+  "duration": 66.505,
   "segments": [
     {
       "start": 0.0,
-      "end": 4.34,
-      "text": "Nếu muốn đầu tư cổ phiếu theo phong cách oa dần bớ phịt, hãy thử bắt đầu với 5 bộ lọc này.",
+      "end": 4.36,
+      "text": "Nếu muốn đầu tư cổ phiếu theo phong cách Warren Buffett, hãy thử bắt đầu với 5 bộ lọc này.",
       "words": [
         {
           "text": "Nếu",
           "start": 0.0,
-          "end": 0.22
+          "end": 0.2
         },
         {
           "text": "muốn",
-          "start": 0.22,
-          "end": 0.4
+          "start": 0.2,
+          "end": 0.36
         },
         {
           "text": "đầu",
-          "start": 0.4,
-          "end": 0.54
+          "start": 0.36,
+          "end": 0.48
         },
         {
           "text": "tư",
-          "start": 0.54,
-          "end": 0.74
+          "start": 0.48,
+          "end": 0.68
         },
         {
           "text": "cổ",
-          "start": 0.74,
-          "end": 0.94
+          "start": 0.68,
+          "end": 0.86
         },
         {
           "text": "phiếu",
-          "start": 0.94,
-          "end": 1.16
+          "start": 0.86,
+          "end": 1.08
         },
         {
           "text": "theo",
-          "start": 1.16,
-          "end": 1.3
+          "start": 1.08,
+          "end": 1.26
         },
         {
           "text": "phong",
-          "start": 1.3,
-          "end": 1.52
+          "start": 1.26,
+          "end": 1.46
         },
         {
           "text": "cách",
-          "start": 1.52,
-          "end": 1.7
+          "start": 1.46,
+          "end": 1.62
         },
         {
-          "text": "oa",
-          "start": 1.7,
-          "end": 2.0
+          "text": "Warren",
+          "start": 1.62,
+          "end": 1.96
         },
         {
-          "text": "dần",
-          "start": 2.0,
-          "end": 2.14
-        },
-        {
-          "text": "bớ",
-          "start": 2.14,
-          "end": 2.32
-        },
-        {
-          "text": "phịt,",
-          "start": 2.32,
-          "end": 2.62
+          "text": "Buffett,",
+          "start": 1.96,
+          "end": 2.48
         },
         {
           "text": "hãy",
-          "start": 2.8,
-          "end": 3.0
+          "start": 2.76,
+          "end": 3.02
         },
         {
           "text": "thử",
-          "start": 3.0,
-          "end": 3.16
+          "start": 3.02,
+          "end": 3.18
         },
         {
           "text": "bắt",
-          "start": 3.16,
+          "start": 3.18,
           "end": 3.36
         },
         {
@@ -101,160 +91,160 @@
         {
           "text": "5",
           "start": 3.7,
-          "end": 3.84
+          "end": 3.86
         },
         {
           "text": "bộ",
-          "start": 3.84,
+          "start": 3.86,
           "end": 4.02
         },
         {
           "text": "lọc",
           "start": 4.02,
-          "end": 4.18
+          "end": 4.2
         },
         {
           "text": "này.",
-          "start": 4.18,
-          "end": 4.34
+          "start": 4.2,
+          "end": 4.36
         }
       ]
     },
     {
-      "start": 4.8,
-      "end": 11.36,
+      "start": 4.74,
+      "end": 11.38,
       "text": "Đầu tiên, ROE phải trên 15%. Điều này giúp tìm những doanh nghiệp có khả năng sinh lời tốt trên vốn chủ sở hữu.",
       "words": [
         {
           "text": "Đầu",
-          "start": 4.8,
+          "start": 4.74,
           "end": 5.14
         },
         {
           "text": "tiên,",
           "start": 5.14,
-          "end": 5.36
+          "end": 5.38
         },
         {
           "text": "ROE",
-          "start": 5.7,
-          "end": 5.94
+          "start": 5.68,
+          "end": 6.16
         },
         {
           "text": "phải",
-          "start": 5.94,
-          "end": 6.12
+          "start": 6.16,
+          "end": 6.3
         },
         {
           "text": "trên",
-          "start": 6.12,
-          "end": 6.34
+          "start": 6.3,
+          "end": 6.52
         },
         {
           "text": "15%.",
-          "start": 6.34,
-          "end": 7.08
+          "start": 6.52,
+          "end": 7.24
         },
         {
           "text": "Điều",
-          "start": 7.08,
-          "end": 7.94
+          "start": 7.24,
+          "end": 8.06
         },
         {
           "text": "này",
-          "start": 7.94,
-          "end": 8.1
+          "start": 8.06,
+          "end": 8.24
         },
         {
           "text": "giúp",
-          "start": 8.1,
-          "end": 8.32
+          "start": 8.24,
+          "end": 8.48
         },
         {
           "text": "tìm",
-          "start": 8.32,
-          "end": 8.56
-        },
-        {
-          "text": "những",
-          "start": 8.56,
+          "start": 8.48,
           "end": 8.7
         },
         {
-          "text": "doanh",
+          "text": "những",
           "start": 8.7,
-          "end": 8.92
+          "end": 8.84
+        },
+        {
+          "text": "doanh",
+          "start": 8.84,
+          "end": 9.04
         },
         {
           "text": "nghiệp",
-          "start": 8.92,
-          "end": 9.08
+          "start": 9.04,
+          "end": 9.2
         },
         {
           "text": "có",
-          "start": 9.08,
-          "end": 9.32
+          "start": 9.2,
+          "end": 9.38
         },
         {
           "text": "khả",
-          "start": 9.32,
-          "end": 9.54
+          "start": 9.38,
+          "end": 9.58
         },
         {
           "text": "năng",
-          "start": 9.54,
-          "end": 9.72
+          "start": 9.58,
+          "end": 9.76
         },
         {
           "text": "sinh",
-          "start": 9.72,
-          "end": 9.96
+          "start": 9.76,
+          "end": 10.0
         },
         {
           "text": "lời",
-          "start": 9.96,
-          "end": 10.08
+          "start": 10.0,
+          "end": 10.12
         },
         {
           "text": "tốt",
-          "start": 10.08,
-          "end": 10.3
+          "start": 10.12,
+          "end": 10.32
         },
         {
           "text": "trên",
-          "start": 10.3,
-          "end": 10.5
+          "start": 10.32,
+          "end": 10.52
         },
         {
           "text": "vốn",
-          "start": 10.5,
-          "end": 10.72
+          "start": 10.52,
+          "end": 10.74
         },
         {
           "text": "chủ",
-          "start": 10.72,
-          "end": 10.94
+          "start": 10.74,
+          "end": 10.96
         },
         {
           "text": "sở",
-          "start": 10.94,
-          "end": 11.14
+          "start": 10.96,
+          "end": 11.16
         },
         {
           "text": "hữu.",
-          "start": 11.14,
-          "end": 11.36
+          "start": 11.16,
+          "end": 11.38
         }
       ]
     },
     {
-      "start": 11.72,
+      "start": 11.74,
       "end": 14.74,
-      "text": "Thứ hai, nựa vai trên vốn chủ sở hữu dưới 0,5 lần.",
+      "text": "Thứ hai, nựa vay trên vốn chủ sở hữu dưới 0,5 lần.",
       "words": [
         {
           "text": "Thứ",
-          "start": 11.72,
+          "start": 11.74,
           "end": 12.04
         },
         {
@@ -265,16 +255,16 @@
         {
           "text": "nựa",
           "start": 12.48,
-          "end": 12.68
+          "end": 12.7
         },
         {
-          "text": "vai",
-          "start": 12.68,
-          "end": 12.82
+          "text": "vay",
+          "start": 12.7,
+          "end": 12.84
         },
         {
           "text": "trên",
-          "start": 12.82,
+          "start": 12.84,
           "end": 13.02
         },
         {
@@ -290,16 +280,16 @@
         {
           "text": "sở",
           "start": 13.42,
-          "end": 13.6
+          "end": 13.62
         },
         {
           "text": "hữu",
-          "start": 13.6,
-          "end": 13.8
+          "start": 13.62,
+          "end": 13.82
         },
         {
           "text": "dưới",
-          "start": 13.8,
+          "start": 13.82,
           "end": 14.04
         },
         {
@@ -321,8 +311,8 @@
     },
     {
       "start": 15.3,
-      "end": 17.72,
-      "text": "Ưu tiên những doanh nghiệp không phụ thuộc quá nhiều vào vốn vai.",
+      "end": 17.76,
+      "text": "Ưu tiên những doanh nghiệp không phụ thuộc quá nhiều vào vốn vay.",
       "words": [
         {
           "text": "Ưu",
@@ -332,16 +322,16 @@
         {
           "text": "tiên",
           "start": 15.58,
-          "end": 15.74
+          "end": 15.68
         },
         {
           "text": "những",
-          "start": 15.74,
-          "end": 15.84
+          "start": 15.68,
+          "end": 15.86
         },
         {
           "text": "doanh",
-          "start": 15.84,
+          "start": 15.86,
           "end": 16.08
         },
         {
@@ -357,11 +347,11 @@
         {
           "text": "phụ",
           "start": 16.4,
-          "end": 16.56
+          "end": 16.58
         },
         {
           "text": "thuộc",
-          "start": 16.56,
+          "start": 16.58,
           "end": 16.76
         },
         {
@@ -377,17 +367,17 @@
         {
           "text": "vào",
           "start": 17.18,
-          "end": 17.32
+          "end": 17.34
         },
         {
           "text": "vốn",
-          "start": 17.32,
+          "start": 17.34,
           "end": 17.54
         },
         {
-          "text": "vai.",
+          "text": "vay.",
           "start": 17.54,
-          "end": 17.72
+          "end": 17.76
         }
       ]
     },
@@ -404,16 +394,16 @@
         {
           "text": "ba,",
           "start": 18.42,
-          "end": 18.56
+          "end": 18.58
         },
         {
           "text": "doanh",
-          "start": 18.86,
-          "end": 19.04
+          "start": 18.84,
+          "end": 19.06
         },
         {
           "text": "nghiệp",
-          "start": 19.04,
+          "start": 19.06,
           "end": 19.2
         },
         {
@@ -424,11 +414,11 @@
         {
           "text": "có",
           "start": 19.34,
-          "end": 19.48
+          "end": 19.5
         },
         {
           "text": "lãi",
-          "start": 19.48,
+          "start": 19.5,
           "end": 19.7
         },
         {
@@ -439,43 +429,43 @@
         {
           "text": "nhất",
           "start": 19.88,
-          "end": 20.04
+          "end": 20.06
         },
         {
           "text": "5",
-          "start": 20.04,
+          "start": 20.06,
           "end": 20.26
         },
         {
           "text": "năm",
           "start": 20.26,
-          "end": 20.42
+          "end": 20.44
         },
         {
           "text": "liên",
-          "start": 20.42,
-          "end": 20.62
+          "start": 20.44,
+          "end": 20.64
         },
         {
           "text": "tiếp.",
-          "start": 20.62,
+          "start": 20.64,
           "end": 20.82
         }
       ]
     },
     {
-      "start": 21.28,
+      "start": 21.26,
       "end": 24.24,
       "text": "Bởi vì lợi nhuận bền vững quan trọng hơn một năm tăng trưởng đột biến.",
       "words": [
         {
           "text": "Bởi",
-          "start": 21.28,
-          "end": 21.68
+          "start": 21.26,
+          "end": 21.66
         },
         {
           "text": "vì",
-          "start": 21.68,
+          "start": 21.66,
           "end": 21.82
         },
         {
@@ -486,21 +476,21 @@
         {
           "text": "nhuận",
           "start": 22.0,
-          "end": 22.16
+          "end": 22.18
         },
         {
           "text": "bền",
-          "start": 22.16,
-          "end": 22.34
+          "start": 22.18,
+          "end": 22.32
         },
         {
           "text": "vững",
-          "start": 22.34,
-          "end": 22.52
+          "start": 22.32,
+          "end": 22.54
         },
         {
           "text": "quan",
-          "start": 22.52,
+          "start": 22.54,
           "end": 22.78
         },
         {
@@ -526,33 +516,33 @@
         {
           "text": "tăng",
           "start": 23.48,
-          "end": 23.66
+          "end": 23.68
         },
         {
           "text": "trưởng",
-          "start": 23.66,
+          "start": 23.68,
           "end": 23.86
         },
         {
           "text": "đột",
           "start": 23.86,
-          "end": 24.02
+          "end": 24.04
         },
         {
           "text": "biến.",
-          "start": 24.02,
+          "start": 24.04,
           "end": 24.24
         }
       ]
     },
     {
-      "start": 24.24,
-      "end": 30.52,
-      "text": "Thứ tư, đây là bộ lọc rất đáng chú ý, dòng tiền kinh doanh chia cho lợi nhuận sau thuế phải đạt ít nhất 0,8",
+      "start": 24.7,
+      "end": 26.88,
+      "text": "Thứ tư, đây là bộ lọc rất đáng chú ý.",
       "words": [
         {
           "text": "Thứ",
-          "start": 24.24,
+          "start": 24.7,
           "end": 24.92
         },
         {
@@ -562,12 +552,12 @@
         },
         {
           "text": "đây",
-          "start": 25.34,
-          "end": 25.58
+          "start": 25.4,
+          "end": 25.6
         },
         {
           "text": "là",
-          "start": 25.58,
+          "start": 25.6,
           "end": 25.74
         },
         {
@@ -583,41 +573,48 @@
         {
           "text": "rất",
           "start": 26.12,
-          "end": 26.26
+          "end": 26.28
         },
         {
           "text": "đáng",
-          "start": 26.26,
-          "end": 26.5
+          "start": 26.28,
+          "end": 26.52
         },
         {
           "text": "chú",
-          "start": 26.5,
-          "end": 26.72
+          "start": 26.52,
+          "end": 26.74
         },
         {
-          "text": "ý,",
-          "start": 26.72,
+          "text": "ý.",
+          "start": 26.74,
           "end": 26.88
-        },
+        }
+      ]
+    },
+    {
+      "start": 26.88,
+      "end": 30.52,
+      "text": "Dòng tiền kinh doanh chia cho lợi nhuận sau thuế phải đạt ít nhất 0,8",
+      "words": [
         {
-          "text": "dòng",
-          "start": 27.28,
+          "text": "Dòng",
+          "start": 26.88,
           "end": 27.42
         },
         {
           "text": "tiền",
           "start": 27.42,
-          "end": 27.6
+          "end": 27.62
         },
         {
           "text": "kinh",
-          "start": 27.6,
-          "end": 27.78
+          "start": 27.62,
+          "end": 27.8
         },
         {
           "text": "doanh",
-          "start": 27.78,
+          "start": 27.8,
           "end": 27.98
         },
         {
@@ -628,11 +625,11 @@
         {
           "text": "cho",
           "start": 28.16,
-          "end": 28.34
+          "end": 28.36
         },
         {
           "text": "lợi",
-          "start": 28.34,
+          "start": 28.36,
           "end": 28.54
         },
         {
@@ -643,11 +640,11 @@
         {
           "text": "sau",
           "start": 28.7,
-          "end": 28.88
+          "end": 28.9
         },
         {
           "text": "thuế",
-          "start": 28.88,
+          "start": 28.9,
           "end": 29.12
         },
         {
@@ -658,43 +655,43 @@
         {
           "text": "đạt",
           "start": 29.32,
-          "end": 29.5
+          "end": 29.52
         },
         {
           "text": "ít",
-          "start": 29.5,
-          "end": 29.68
+          "start": 29.52,
+          "end": 29.7
         },
         {
           "text": "nhất",
-          "start": 29.68,
-          "end": 29.84
+          "start": 29.7,
+          "end": 29.86
         },
         {
           "text": "0",
-          "start": 29.84,
-          "end": 30.06
+          "start": 29.86,
+          "end": 30.08
         },
         {
           "text": ",8",
-          "start": 30.06,
+          "start": 30.08,
           "end": 30.52
         }
       ]
     },
     {
       "start": 30.52,
-      "end": 34.08,
-      "text": "Có lợi nhuận thôi chưa đủ, doanh nghiệp còn phải tạo ra tiền thật",
+      "end": 32.3,
+      "text": "Có lợi nhuận thôi chưa đủ",
       "words": [
         {
           "text": "Có",
           "start": 30.52,
-          "end": 31.28
+          "end": 31.3
         },
         {
           "text": "lợi",
-          "start": 31.28,
+          "start": 31.3,
           "end": 31.54
         },
         {
@@ -713,33 +710,40 @@
           "end": 32.1
         },
         {
-          "text": "đủ,",
+          "text": "đủ",
           "start": 32.1,
           "end": 32.3
-        },
+        }
+      ]
+    },
+    {
+      "start": 32.3,
+      "end": 34.08,
+      "text": "Doanh nghiệp còn phải tạo ra tiền thật",
+      "words": [
         {
-          "text": "doanh",
-          "start": 32.62,
-          "end": 32.78
+          "text": "Doanh",
+          "start": 32.3,
+          "end": 32.8
         },
         {
           "text": "nghiệp",
-          "start": 32.78,
+          "start": 32.8,
           "end": 32.94
         },
         {
           "text": "còn",
           "start": 32.94,
-          "end": 33.12
+          "end": 33.14
         },
         {
           "text": "phải",
-          "start": 33.12,
-          "end": 33.3
+          "start": 33.14,
+          "end": 33.32
         },
         {
           "text": "tạo",
-          "start": 33.3,
+          "start": 33.32,
           "end": 33.54
         },
         {
@@ -772,21 +776,21 @@
         {
           "text": "cùng,",
           "start": 34.74,
-          "end": 34.92
+          "end": 34.94
         },
         {
           "text": "PE",
-          "start": 35.18,
-          "end": 35.38
+          "start": 35.2,
+          "end": 35.4
         },
         {
           "text": "dưới",
-          "start": 35.38,
-          "end": 35.64
+          "start": 35.4,
+          "end": 35.66
         },
         {
           "text": "15",
-          "start": 35.64,
+          "start": 35.66,
           "end": 35.94
         }
       ]
@@ -804,11 +808,11 @@
         {
           "text": "tiêu",
           "start": 36.82,
-          "end": 36.96
+          "end": 36.98
         },
         {
           "text": "là",
-          "start": 36.96,
+          "start": 36.98,
           "end": 37.1
         },
         {
@@ -819,41 +823,41 @@
         {
           "text": "mua",
           "start": 37.3,
-          "end": 37.48
+          "end": 37.5
         },
         {
           "text": "doanh",
-          "start": 37.48,
+          "start": 37.5,
           "end": 37.66
         },
         {
           "text": "nghiệp",
           "start": 37.66,
-          "end": 37.82
+          "end": 37.84
         },
         {
           "text": "tốt",
-          "start": 37.82,
-          "end": 38.04
+          "start": 37.84,
+          "end": 38.06
         },
         {
           "text": "với",
-          "start": 38.04,
-          "end": 38.22
+          "start": 38.06,
+          "end": 38.24
         },
         {
           "text": "mức",
-          "start": 38.22,
-          "end": 38.38
+          "start": 38.24,
+          "end": 38.4
         },
         {
           "text": "giá",
-          "start": 38.38,
-          "end": 38.6
+          "start": 38.4,
+          "end": 38.62
         },
         {
           "text": "quá",
-          "start": 38.6,
+          "start": 38.62,
           "end": 38.8
         },
         {
@@ -865,8 +869,8 @@
     },
     {
       "start": 39.02,
-      "end": 44.34,
-      "text": "Và khi áp dụng bộ lọc này vào thị trường chứng khoán Việt Nam, chúng ta có một số cái tên đáng chú ý",
+      "end": 42.12,
+      "text": "Và khi áp dụng bộ lọc này vào thị trường chứng khoán Việt Nam",
       "words": [
         {
           "text": "Và",
@@ -906,488 +910,495 @@
         {
           "text": "vào",
           "start": 40.76,
-          "end": 40.98
+          "end": 40.94
         },
         {
           "text": "thị",
-          "start": 40.98,
-          "end": 41.14
+          "start": 40.94,
+          "end": 41.1
         },
         {
           "text": "trường",
-          "start": 41.14,
-          "end": 41.34
+          "start": 41.1,
+          "end": 41.3
         },
         {
           "text": "chứng",
-          "start": 41.34,
-          "end": 41.52
+          "start": 41.3,
+          "end": 41.48
         },
         {
           "text": "khoán",
-          "start": 41.52,
-          "end": 41.74
+          "start": 41.48,
+          "end": 41.7
         },
         {
           "text": "Việt",
-          "start": 41.74,
-          "end": 41.88
+          "start": 41.7,
+          "end": 41.86
         },
         {
-          "text": "Nam,",
-          "start": 41.88,
-          "end": 42.14
-        },
-        {
-          "text": "chúng",
-          "start": 42.58,
-          "end": 42.76
-        },
-        {
-          "text": "ta",
-          "start": 42.76,
-          "end": 42.9
-        },
-        {
-          "text": "có",
-          "start": 42.9,
-          "end": 43.08
-        },
-        {
-          "text": "một",
-          "start": 43.08,
-          "end": 43.26
-        },
-        {
-          "text": "số",
-          "start": 43.26,
-          "end": 43.42
-        },
-        {
-          "text": "cái",
-          "start": 43.42,
-          "end": 43.58
-        },
-        {
-          "text": "tên",
-          "start": 43.58,
-          "end": 43.78
-        },
-        {
-          "text": "đáng",
-          "start": 43.78,
-          "end": 43.98
-        },
-        {
-          "text": "chú",
-          "start": 43.98,
-          "end": 44.18
-        },
-        {
-          "text": "ý",
-          "start": 44.18,
-          "end": 44.34
+          "text": "Nam",
+          "start": 41.86,
+          "end": 42.12
         }
       ]
     },
     {
-      "start": 44.9,
-      "end": 48.32,
+      "start": 42.12,
+      "end": 44.22,
+      "text": "Chúng ta có một số cái tên đáng chú ý",
+      "words": [
+        {
+          "text": "Chúng",
+          "start": 42.12,
+          "end": 42.68
+        },
+        {
+          "text": "ta",
+          "start": 42.68,
+          "end": 42.78
+        },
+        {
+          "text": "có",
+          "start": 42.78,
+          "end": 42.98
+        },
+        {
+          "text": "một",
+          "start": 42.98,
+          "end": 43.14
+        },
+        {
+          "text": "số",
+          "start": 43.14,
+          "end": 43.32
+        },
+        {
+          "text": "cái",
+          "start": 43.32,
+          "end": 43.48
+        },
+        {
+          "text": "tên",
+          "start": 43.48,
+          "end": 43.66
+        },
+        {
+          "text": "đáng",
+          "start": 43.66,
+          "end": 43.86
+        },
+        {
+          "text": "chú",
+          "start": 43.86,
+          "end": 44.06
+        },
+        {
+          "text": "ý",
+          "start": 44.06,
+          "end": 44.22
+        }
+      ]
+    },
+    {
+      "start": 44.78,
+      "end": 48.26,
       "text": "Đáng chú ý có VNM, SAB trong nhóm thực phẩm đồ uống",
       "words": [
         {
           "text": "Đáng",
-          "start": 44.9,
-          "end": 45.3
+          "start": 44.78,
+          "end": 45.18
         },
         {
           "text": "chú",
-          "start": 45.3,
-          "end": 45.48
+          "start": 45.18,
+          "end": 45.4
         },
         {
           "text": "ý",
-          "start": 45.48,
-          "end": 45.6
+          "start": 45.4,
+          "end": 45.5
         },
         {
           "text": "có",
-          "start": 45.6,
-          "end": 45.78
+          "start": 45.5,
+          "end": 45.7
         },
         {
           "text": "VNM,",
-          "start": 45.78,
-          "end": 46.28
+          "start": 45.7,
+          "end": 46.22
         },
         {
           "text": "SAB",
-          "start": 46.52,
+          "start": 46.46,
           "end": 47.0
         },
         {
           "text": "trong",
           "start": 47.0,
-          "end": 47.26
+          "end": 47.24
         },
         {
           "text": "nhóm",
-          "start": 47.26,
-          "end": 47.48
+          "start": 47.24,
+          "end": 47.44
         },
         {
           "text": "thực",
-          "start": 47.48,
-          "end": 47.62
+          "start": 47.44,
+          "end": 47.58
         },
         {
           "text": "phẩm",
-          "start": 47.62,
-          "end": 47.88
+          "start": 47.58,
+          "end": 47.82
         },
         {
           "text": "đồ",
-          "start": 47.88,
-          "end": 48.06
+          "start": 47.82,
+          "end": 48.0
         },
         {
           "text": "uống",
-          "start": 48.06,
-          "end": 48.32
+          "start": 48.0,
+          "end": 48.26
         }
       ]
     },
     {
-      "start": 49.02,
-      "end": 50.24,
+      "start": 48.9,
+      "end": 50.16,
       "text": "HAH trong ngành vận tải",
       "words": [
         {
           "text": "HAH",
-          "start": 49.02,
-          "end": 49.42
+          "start": 48.9,
+          "end": 49.3
         },
         {
           "text": "trong",
-          "start": 49.42,
-          "end": 49.68
+          "start": 49.3,
+          "end": 49.54
         },
         {
           "text": "ngành",
-          "start": 49.68,
-          "end": 49.84
+          "start": 49.54,
+          "end": 49.72
         },
         {
           "text": "vận",
-          "start": 49.84,
-          "end": 50.0
+          "start": 49.72,
+          "end": 49.92
         },
         {
           "text": "tải",
-          "start": 50.0,
-          "end": 50.24
+          "start": 49.92,
+          "end": 50.16
         }
       ]
     },
     {
-      "start": 51.02,
-      "end": 52.22,
+      "start": 50.94,
+      "end": 52.16,
       "text": "DCM trong ngành hóa chất",
       "words": [
         {
           "text": "DCM",
-          "start": 51.02,
-          "end": 51.42
+          "start": 50.94,
+          "end": 51.34
         },
         {
           "text": "trong",
-          "start": 51.42,
-          "end": 51.6
+          "start": 51.34,
+          "end": 51.52
         },
         {
           "text": "ngành",
-          "start": 51.6,
-          "end": 51.8
+          "start": 51.52,
+          "end": 51.72
         },
         {
           "text": "hóa",
-          "start": 51.8,
-          "end": 52.04
+          "start": 51.72,
+          "end": 51.96
         },
         {
           "text": "chất",
-          "start": 52.04,
-          "end": 52.22
+          "start": 51.96,
+          "end": 52.16
         }
       ]
     },
     {
-      "start": 52.78,
-      "end": 56.38,
-      "text": "và NT2, QTP, TV1, TV2 trong nhóm điện.",
+      "start": 52.16,
+      "end": 56.18,
+      "text": "Và NT2, QTP, TV1, TV2 trong nhóm điện",
       "words": [
         {
-          "text": "và",
-          "start": 52.78,
-          "end": 53.18
+          "text": "Và",
+          "start": 52.16,
+          "end": 52.92
         },
         {
           "text": "NT2,",
-          "start": 53.18,
-          "end": 53.58
+          "start": 52.92,
+          "end": 53.44
         },
         {
           "text": "QTP,",
-          "start": 53.84,
-          "end": 54.18
+          "start": 53.76,
+          "end": 54.08
         },
         {
           "text": "TV1,",
-          "start": 54.58,
-          "end": 55.04
+          "start": 54.46,
+          "end": 54.9
         },
         {
           "text": "TV2",
-          "start": 55.24,
-          "end": 55.76
+          "start": 55.08,
+          "end": 55.6
         },
         {
           "text": "trong",
-          "start": 55.76,
-          "end": 55.92
+          "start": 55.6,
+          "end": 55.76
         },
         {
           "text": "nhóm",
-          "start": 55.92,
-          "end": 56.12
+          "start": 55.76,
+          "end": 55.98
         },
         {
-          "text": "điện.",
-          "start": 56.12,
-          "end": 56.38
+          "text": "điện",
+          "start": 55.98,
+          "end": 56.18
         }
       ]
     },
     {
-      "start": 56.56,
-      "end": 59.76,
-      "text": "Nhưng hãy nhớ, lọc được cổ phiếu tốt không có nghĩa là nên mua ngay.",
+      "start": 56.18,
+      "end": 59.62,
+      "text": "Nhưng hãy nhớ, lọc được cổ phiếu tốt không có nghĩa là nên mua ngay",
       "words": [
         {
           "text": "Nhưng",
-          "start": 56.56,
-          "end": 56.96
+          "start": 56.18,
+          "end": 56.82
         },
         {
           "text": "hãy",
-          "start": 56.96,
-          "end": 57.12
+          "start": 56.82,
+          "end": 56.98
         },
         {
           "text": "nhớ,",
-          "start": 57.12,
-          "end": 57.38
+          "start": 56.98,
+          "end": 57.24
         },
         {
           "text": "lọc",
-          "start": 57.7,
-          "end": 57.84
+          "start": 57.56,
+          "end": 57.7
         },
         {
           "text": "được",
-          "start": 57.84,
-          "end": 57.94
+          "start": 57.7,
+          "end": 57.8
         },
         {
           "text": "cổ",
-          "start": 57.94,
-          "end": 58.14
+          "start": 57.8,
+          "end": 58.0
         },
         {
           "text": "phiếu",
-          "start": 58.14,
-          "end": 58.36
+          "start": 58.0,
+          "end": 58.22
         },
         {
           "text": "tốt",
-          "start": 58.36,
-          "end": 58.52
+          "start": 58.22,
+          "end": 58.38
         },
         {
           "text": "không",
-          "start": 58.52,
-          "end": 58.72
+          "start": 58.38,
+          "end": 58.58
         },
         {
           "text": "có",
-          "start": 58.72,
-          "end": 58.9
+          "start": 58.58,
+          "end": 58.76
         },
         {
           "text": "nghĩa",
-          "start": 58.9,
-          "end": 59.12
+          "start": 58.76,
+          "end": 58.98
         },
         {
           "text": "là",
-          "start": 59.12,
-          "end": 59.22
+          "start": 58.98,
+          "end": 59.08
         },
         {
           "text": "nên",
-          "start": 59.22,
-          "end": 59.38
+          "start": 59.08,
+          "end": 59.24
         },
         {
           "text": "mua",
-          "start": 59.38,
-          "end": 59.58
+          "start": 59.24,
+          "end": 59.44
         },
         {
-          "text": "ngay.",
-          "start": 59.58,
-          "end": 59.76
+          "text": "ngay",
+          "start": 59.44,
+          "end": 59.62
         }
       ]
     },
     {
-      "start": 60.18,
-      "end": 61.54,
-      "text": "Đây chỉ là bước đầu tiên.",
+      "start": 59.62,
+      "end": 61.4,
+      "text": "Đây chỉ là bước đầu tiên",
       "words": [
         {
           "text": "Đây",
-          "start": 60.18,
-          "end": 60.58
+          "start": 59.62,
+          "end": 60.4
         },
         {
           "text": "chỉ",
-          "start": 60.58,
-          "end": 60.74
+          "start": 60.4,
+          "end": 60.6
         },
         {
           "text": "là",
-          "start": 60.74,
-          "end": 60.94
+          "start": 60.6,
+          "end": 60.8
         },
         {
           "text": "bước",
-          "start": 60.94,
-          "end": 61.1
+          "start": 60.8,
+          "end": 60.96
         },
         {
           "text": "đầu",
-          "start": 61.1,
-          "end": 61.26
+          "start": 60.96,
+          "end": 61.14
         },
         {
-          "text": "tiên.",
-          "start": 61.26,
-          "end": 61.54
+          "text": "tiên",
+          "start": 61.14,
+          "end": 61.4
         }
       ]
     },
     {
-      "start": 62.04,
-      "end": 64.5,
+      "start": 61.9,
+      "end": 64.36,
       "text": "Bạn muốn mình phân tích sâu mã nào trong danh sách này?",
       "words": [
         {
           "text": "Bạn",
-          "start": 62.04,
-          "end": 62.44
+          "start": 61.9,
+          "end": 62.3
         },
         {
           "text": "muốn",
-          "start": 62.44,
-          "end": 62.62
+          "start": 62.3,
+          "end": 62.48
         },
         {
           "text": "mình",
-          "start": 62.62,
-          "end": 62.8
+          "start": 62.48,
+          "end": 62.66
         },
         {
           "text": "phân",
-          "start": 62.8,
-          "end": 63.02
+          "start": 62.66,
+          "end": 62.88
         },
         {
           "text": "tích",
-          "start": 63.02,
-          "end": 63.18
+          "start": 62.88,
+          "end": 63.04
         },
         {
           "text": "sâu",
-          "start": 63.18,
-          "end": 63.4
+          "start": 63.04,
+          "end": 63.26
         },
         {
           "text": "mã",
-          "start": 63.4,
-          "end": 63.54
+          "start": 63.26,
+          "end": 63.4
         },
         {
           "text": "nào",
-          "start": 63.54,
-          "end": 63.76
+          "start": 63.4,
+          "end": 63.62
         },
         {
           "text": "trong",
-          "start": 63.76,
-          "end": 63.96
+          "start": 63.62,
+          "end": 63.82
         },
         {
           "text": "danh",
-          "start": 63.96,
-          "end": 64.18
+          "start": 63.82,
+          "end": 64.04
         },
         {
           "text": "sách",
-          "start": 64.18,
-          "end": 64.32
+          "start": 64.04,
+          "end": 64.18
         },
         {
           "text": "này?",
-          "start": 64.32,
-          "end": 64.5
+          "start": 64.18,
+          "end": 64.36
         }
       ]
     },
     {
-      "start": 64.94,
-      "end": 66.26,
-      "text": "Hãy để lại bình luận nhé!",
+      "start": 64.8,
+      "end": 66.12,
+      "text": "Hãy để lại bình luận nhé",
       "words": [
         {
           "text": "Hãy",
-          "start": 64.94,
-          "end": 65.34
+          "start": 64.8,
+          "end": 65.2
         },
         {
           "text": "để",
-          "start": 65.34,
-          "end": 65.48
+          "start": 65.2,
+          "end": 65.34
         },
         {
           "text": "lại",
-          "start": 65.48,
-          "end": 65.68
+          "start": 65.34,
+          "end": 65.54
         },
         {
           "text": "bình",
-          "start": 65.68,
-          "end": 65.86
+          "start": 65.54,
+          "end": 65.72
         },
         {
           "text": "luận",
-          "start": 65.86,
-          "end": 66.04
+          "start": 65.72,
+          "end": 65.9
         },
         {
-          "text": "nhé!",
-          "start": 66.04,
-          "end": 66.26
+          "text": "nhé",
+          "start": 65.9,
+          "end": 66.12
         }
       ]
     }

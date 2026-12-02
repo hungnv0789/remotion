@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "reviewFile": "out/0212-1-pronunciation-v3.mp3",
+  "sourceSha256": "a1989caf21559c869c671f705e98a0c41b605adddf335c5c90bb279800d93c51",
+  "durationSeconds": 66.504125,
+  "pronunciations": {
+    "Warren Buffett": "Wa Ren Búp Phét",
+    "ROE": "Rờ o e",
+    "VNM": "Vê Nờ Mờ"
+  },
+  "policy": "Use the approved MP3 byte for byte; do not regenerate TTS for this render.",
+  "bundledSource": "0212-1.mp3"
+}

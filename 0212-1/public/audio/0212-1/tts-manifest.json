@@ -9,10 +9,10 @@
   "presetDescription": "Nữ · Bắc · Giọng đọc tự nhiên",
   "presetGender": "female",
   "pronunciations": {
-    "Warren Buffett": "Oa rần Bớ phịt",
-    "ROE": "rô i",
+    "Warren Buffett": "Wa Ren Búp Phét",
+    "ROE": "Rờ o e",
     "P/E": "pê e",
-    "VNM": "vê nờ mờ",
+    "VNM": "Vê Nờ Mờ",
     "SAB": "ét a bê",
     "HAH": "hát a hát",
     "DCM": "đê xê mờ",
@@ -23,6 +23,6 @@
   },
   "sampleRate": 48000,
   "tempo": 1.08,
-  "sourceDurationSeconds": 66.64672916666666,
-  "sourceSha256": "75a6e0c97db65db0a1f0a4615ea242cb4e9ee3ea65465a9f8044357ec161e620"
+  "sourceDurationSeconds": 66.504125,
+  "sourceSha256": "a1989caf21559c869c671f705e98a0c41b605adddf335c5c90bb279800d93c51"
 }
