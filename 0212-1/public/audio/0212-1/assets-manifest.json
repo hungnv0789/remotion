@@ -1,0 +1,47 @@
+[
+  {
+    "path": "audio/0212-1/0212-1.mp3",
+    "bytes": 1333964,
+    "sha256": "75a6e0c97db65db0a1f0a4615ea242cb4e9ee3ea65465a9f8044357ec161e620"
+  },
+  {
+    "path": "audio/0212-1/finance-news.wav",
+    "bytes": 6494128,
+    "sha256": "802ef0f2ad30c1213aba2b53b0a3b0c30bed8e88461100955a5e7a1286667d1d"
+  },
+  {
+    "path": "audio/0212-1/mix-calibration.json",
+    "bytes": 557,
+    "sha256": "0d648407d889ade453404c79b881dfdc99a5b99a7e91927b51239a14279ae855"
+  },
+  {
+    "path": "audio/0212-1/news-sting.wav",
+    "bytes": 33644,
+    "sha256": "3e81efeb7829f76ff0a6b73837443fde1a33dd8825936e5581942f94fb38e0a1"
+  },
+  {
+    "path": "audio/0212-1/production-manifest.json",
+    "bytes": 1883,
+    "sha256": "3ae75da02f9d8e5dfe43ee48aa031e7a0bdbd2c4da507f5ecb865d97bf21c0d0"
+  },
+  {
+    "path": "audio/0212-1/tts-manifest.json",
+    "bytes": 824,
+    "sha256": "d98eb34e2745384cd9d16542ca0e4e9a8436feb298d09581821bafe869ebed58"
+  },
+  {
+    "path": "audio/0212-1/voiceover.wav",
+    "bytes": 6398164,
+    "sha256": "a8f1ec648ba8cc1383f1f6b9311c496027237598cff694d1f53f75ae961dfe91"
+  },
+  {
+    "path": "images/photo-credit.json",
+    "bytes": 824,
+    "sha256": "a8e8e2a3c7007b23dcf7fba4ab34bd7ee65b13c7896ea20bcc16908c353b4471"
+  },
+  {
+    "path": "images/warren-buffett.jpg",
+    "bytes": 276903,
+    "sha256": "2edd02e365a029beb53b898e21014884dceb91e68ac2a202463e18c936892777"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "voiceAlias": "female_north",
+  "engine": "VieNeu-TTS v3 Turbo",
+  "sdkVersion": "3.8.4",
+  "model": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+  "modelLicense": "Apache-2.0",
+  "backend": "ONNX CPU fp32",
+  "preset": "Ngọc Huyền",
+  "presetDescription": "Nữ · Bắc · Giọng đọc tự nhiên",
+  "presetGender": "female",
+  "pronunciations": {
+    "Warren Buffett": "Oa rần Bớ phịt",
+    "ROE": "rô i",
+    "P/E": "pê e",
+    "VNM": "vê nờ mờ",
+    "SAB": "ét a bê",
+    "HAH": "hát a hát",
+    "DCM": "đê xê mờ",
+    "NT2": "en tê hai",
+    "QTP": "quy tê pê",
+    "TV1": "tê vê một",
+    "TV2": "tê vê hai"
+  },
+  "sampleRate": 48000,
+  "tempo": 1.08,
+  "sourceDurationSeconds": 66.64672916666666,
+  "sourceSha256": "75a6e0c97db65db0a1f0a4615ea242cb4e9ee3ea65465a9f8044357ec161e620"
+}

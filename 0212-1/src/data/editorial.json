@@ -1,0 +1,403 @@
+[
+  {
+    "id": "hook",
+    "section": "PHONG CÁCH ĐẦU TƯ GIÁ TRỊ",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Lọc cổ phiếu theo\nphong cách Buffett.",
+        "value": "5 TIÊU CHÍ",
+        "label": "TÌM DOANH NGHIỆP TỐT • GIÁ HỢP LÝ",
+        "detail": "Bắt đầu từ chất lượng tài chính và định giá.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "5 BỘ LỌC",
+          "PHONG CÁCH ĐẦU TƯ GIÁ TRỊ"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "hãy thử bắt đầu",
+        "title": "5 bộ lọc\nđể bắt đầu sàng lọc.",
+        "value": "DOANH NGHIỆP TỐT",
+        "label": "TÀI CHÍNH • LỢI NHUẬN • GIÁ MUA",
+        "detail": "Một khung tham khảo trước khi phân tích sâu.",
+        "graphic": "filterList",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  },
+  {
+    "id": "roe",
+    "section": "ROE • HIỆU QUẢ VỐN CHỦ",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "ROE phải\ntrên 15%.",
+        "value": "ROE > 15%",
+        "label": "TIÊU CHÍ 01 • SINH LỜI VỐN CHỦ",
+        "detail": "Tìm doanh nghiệp sử dụng vốn hiệu quả.",
+        "graphic": "donut",
+        "nodes": [
+          "SINH LỜI",
+          "VỐN CHỦ SỞ HỮU",
+          "NGƯỠNG SÀNG LỌC"
+        ],
+        "values": [
+          15
+        ],
+        "metrics": [
+          ">15%"
+        ],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Điều này giúp",
+        "title": "Khả năng sinh lời tốt\ntrên vốn chủ sở hữu.",
+        "value": "HIỆU QUẢ VỐN CHỦ",
+        "label": "ROE > 15%",
+        "detail": "Đây là một ngưỡng sàng lọc ban đầu.",
+        "graphic": "flow",
+        "nodes": [
+          "VỐN CHỦ",
+          "LỢI NHUẬN",
+          "HIỆU QUẢ",
+          "SINH LỜI",
+          "ROE"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  },
+  {
+    "id": "debt",
+    "section": "NỢ VAY • ĐÒN BẨY TÀI CHÍNH",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Nợ vay / vốn chủ\ndưới 0,5 lần.",
+        "value": "< 0,5 LẦN",
+        "label": "NỢ VAY / VỐN CHỦ SỞ HỮU",
+        "detail": "Tỷ lệ nợ vay so với vốn chủ sở hữu.",
+        "graphic": "comparison",
+        "nodes": [
+          "NỢ VAY / VCSH",
+          "ƯU TIÊN"
+        ],
+        "values": [],
+        "metrics": [
+          "<0,5",
+          "ÍT NỢ"
+        ],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Ưu tiên",
+        "title": "Ít phụ thuộc\nvào vốn vay.",
+        "value": "ĐÒN BẨY THẤP",
+        "label": "TIÊU CHÍ 02 • NỢ VAY / VCSH < 0,5",
+        "detail": "Ưu tiên tài chính lành mạnh.",
+        "graphic": "cards",
+        "nodes": [
+          "NỢ VAY THẤP",
+          "VỐN CHỦ",
+          "ÍT PHỤ THUỘC",
+          "LÀNH MẠNH"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  },
+  {
+    "id": "profit",
+    "section": "LỢI NHUẬN • SỰ BỀN VỮNG",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Có lãi ít nhất\n5 năm liên tiếp.",
+        "value": "≥ 5 NĂM",
+        "label": "TIÊU CHÍ 03 • LIÊN TỤC CÓ LÃI",
+        "detail": "Nhìn vào sự ổn định qua nhiều năm.",
+        "graphic": "profitRun",
+        "nodes": [
+          "TỐI THIỂU 5 NĂM LIÊN TIẾP",
+          "CÓ LÃI",
+          "MINH HỌA ĐIỀU KIỆN SÀNG LỌC"
+        ],
+        "values": [],
+        "metrics": [
+          "NĂM 1",
+          "NĂM 2",
+          "NĂM 3",
+          "NĂM 4",
+          "NĂM 5"
+        ],
+        "tone": "teal",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Bởi vì",
+        "title": "Bền vững quan trọng hơn\nmột năm đột biến.",
+        "value": "LỢI NHUẬN BỀN VỮNG",
+        "label": "KHÔNG CHỈ NHÌN MỘT NĂM TĂNG TRƯỞNG",
+        "detail": "Ưu tiên sự ổn định của doanh nghiệp.",
+        "graphic": "comparison",
+        "nodes": [
+          "BỀN VỮNG",
+          "ĐỘT BIẾN"
+        ],
+        "values": [],
+        "metrics": [
+          "LIÊN TIẾP",
+          "MỘT NĂM"
+        ],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  },
+  {
+    "id": "cashflow",
+    "section": "DÒNG TIỀN THẬT • CFO / LNST",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Bộ lọc dòng tiền\nrất đáng chú ý.",
+        "value": "CFO / LNST ≥ 0,8",
+        "label": "TIÊU CHÍ 04 • LỢI NHUẬN ĐI CÙNG TIỀN",
+        "detail": "CFO là dòng tiền kinh doanh; LNST là lợi nhuận sau thuế.",
+        "graphic": "donut",
+        "nodes": [
+          "DÒNG TIỀN KINH DOANH",
+          "LỢI NHUẬN SAU THUẾ",
+          "NGƯỠNG TỐI THIỂU"
+        ],
+        "values": [
+          80
+        ],
+        "metrics": [
+          "≥0,8"
+        ],
+        "tone": "teal",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Dòng tiền kinh doanh",
+        "title": "Dòng tiền kinh doanh\nchia lợi nhuận sau thuế.",
+        "value": "ÍT NHẤT 0,8",
+        "label": "CFO / LNST ≥ 0,8",
+        "detail": "Theo dõi khả năng chuyển lợi nhuận thành tiền.",
+        "graphic": "comparison",
+        "nodes": [
+          "DÒNG TIỀN",
+          "LỢI NHUẬN"
+        ],
+        "values": [],
+        "metrics": [
+          "CFO",
+          "LNST"
+        ],
+        "tone": "teal",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Có lợi nhuận",
+        "title": "Có lợi nhuận chưa đủ.\nPhải tạo ra tiền thật!",
+        "value": "DÒNG TIỀN THẬT",
+        "label": "LỢI NHUẬN PHẢI ĐI CÙNG DÒNG TIỀN",
+        "detail": "Đó là trọng tâm của tiêu chí thứ tư.",
+        "graphic": "flow",
+        "nodes": [
+          "KINH DOANH",
+          "DÒNG TIỀN",
+          "LỢI NHUẬN",
+          "TIỀN THẬT",
+          "CHẤT LƯỢNG"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "teal",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  },
+  {
+    "id": "valuation",
+    "section": "ĐỊNH GIÁ • P/E",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Tiêu chí cuối cùng:\nP/E dưới 15.",
+        "value": "P/E < 15",
+        "label": "TIÊU CHÍ 05 • ĐỊNH GIÁ",
+        "detail": "Doanh nghiệp tốt cần đi cùng giá hợp lý.",
+        "graphic": "comparison",
+        "nodes": [
+          "CHẤT LƯỢNG",
+          "GIÁ HỢP LÝ"
+        ],
+        "values": [],
+        "metrics": [
+          "DOANH NGHIỆP",
+          "P/E <15"
+        ],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Mục tiêu",
+        "title": "Tránh mua doanh nghiệp tốt\nvới mức giá quá đắt.",
+        "value": "GIÁ MUA HỢP LÝ",
+        "label": "CHẤT LƯỢNG TỐT • ĐỊNH GIÁ PHÙ HỢP",
+        "detail": "Không bỏ qua giá mua khi đánh giá cơ hội.",
+        "graphic": "cards",
+        "nodes": [
+          "DOANH NGHIỆP TỐT",
+          "ĐỊNH GIÁ",
+          "GIÁ HỢP LÝ",
+          "TRÁNH MUA ĐẮT"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  },
+  {
+    "id": "candidates",
+    "section": "DANH SÁCH SÀNG LỌC SƠ BỘ",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Một số cái tên\ntrên thị trường Việt Nam.",
+        "value": "8 MÃ CỔ PHIẾU",
+        "label": "DANH SÁCH SÀNG LỌC SƠ BỘ",
+        "detail": "Cần kiểm chứng dữ liệu và phân tích thêm.",
+        "graphic": "sectorList",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "SÀNG LỌC SƠ BỘ • CẦN KIỂM CHỨNG DỮ LIỆU"
+      },
+      {
+        "anchor": "Đáng chú ý có VNM",
+        "title": "Thực phẩm – đồ uống:\nVNM và SAB.",
+        "value": "VNM · SAB",
+        "label": "02 MÃ • THỰC PHẨM – ĐỒ UỐNG",
+        "detail": "Các mã trong danh sách cần được phân tích riêng.",
+        "graphic": "sectorList",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP",
+        "highlight": 0
+      },
+      {
+        "anchor": "HAH",
+        "title": "Vận tải:\nmã HAH.",
+        "value": "HAH",
+        "label": "NHÓM VẬN TẢI",
+        "detail": "Danh sách sàng lọc chỉ là bước đầu.",
+        "graphic": "sectorList",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP",
+        "highlight": 1
+      },
+      {
+        "anchor": "DCM",
+        "title": "Hóa chất:\nmã DCM.",
+        "value": "DCM",
+        "label": "NHÓM HÓA CHẤT",
+        "detail": "Cần kiểm chứng dữ liệu tài chính.",
+        "graphic": "sectorList",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP",
+        "highlight": 2
+      },
+      {
+        "anchor": "và NT2",
+        "title": "Nhóm điện:\nNT2, QTP, TV1, TV2.",
+        "value": "NT2 · QTP · TV1 · TV2",
+        "label": "04 MÃ • NHÓM ĐIỆN",
+        "detail": "Đánh giá từng doanh nghiệp trước khi quyết định.",
+        "graphic": "sectorList",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP",
+        "highlight": 3
+      }
+    ]
+  },
+  {
+    "id": "closing",
+    "section": "LƯU Ý & CÂU HỎI CỦA BẠN",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Lọc được cổ phiếu tốt\nchưa phải mua ngay.",
+        "value": "SÀNG LỌC ≠ MUA NGAY",
+        "label": "DOANH NGHIỆP TỐT ≠ CỔ PHIẾU CHẮC CHẮN TĂNG",
+        "detail": "Lọc được tên chỉ là bước đầu tiên.",
+        "graphic": "notice",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Đây chỉ là bước đầu tiên",
+        "title": "Bước đầu sàng lọc,\nsau đó phân tích thêm.",
+        "value": "PHÂN TÍCH THÊM",
+        "label": "CẦN KIỂM CHỨNG DỮ LIỆU",
+        "detail": "Đánh giá kỹ trước khi ra quyết định.",
+        "graphic": "notice",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      },
+      {
+        "anchor": "Bạn muốn mình",
+        "title": "Bạn chọn mã nào\nđể phân tích sâu?",
+        "value": "BẠN CHỌN MÃ NÀO?",
+        "label": "BÌNH LUẬN • FOLLOW ĐỂ KHÁM PHÁ BỘ LỌC MỚI",
+        "detail": "Hãy để lại góc nhìn của bạn bên dưới.",
+        "graphic": "notice",
+        "nodes": [],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "MINH HỌA TIÊU CHÍ • KHÔNG PHẢI DỮ LIỆU DOANH NGHIỆP"
+      }
+    ]
+  }
+]
