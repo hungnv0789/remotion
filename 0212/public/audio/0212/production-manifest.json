@@ -1,0 +1,23 @@
+{
+  "sourceFile": "0212.mp3",
+  "sourceSha256": "d082ab63d36d6143e9c6808313f90b5b3710305fbb66e519225e075e2ab80d0f",
+  "durationSeconds": 53.59020833333334,
+  "audioPolicy": "Original supplied MP3 preserved byte for byte; playbackRate 1; no TTS.",
+  "transcription": "mobiuslabsgmbh/faster-whisper-large-v3-turbo, local CPU int8; spelling and proper names reviewed.",
+  "alignmentMatchRatio": 0.9699769053117783,
+  "music": "Original news tension and electronic finance bed, 108 BPM; no third-party samples",
+  "mix": {
+    "targetMusicBelowVoiceDb": -24,
+    "safetyHeadroomDb": 6,
+    "sourceBedTargetDb": -30,
+    "musicVolume": 0.056179,
+    "voiceVolume": 0.82,
+    "duckFactor": 0.65,
+    "activeVoiceRms": 0.1054193082020148,
+    "rawMusicMonoRms": 0.07485921150640501,
+    "method": "Active speech 50ms RMS, caption ducking and 6 dB headroom checked against the actual mono/stereo render.",
+    "musicOrigin": "Original procedural synthesis, no third-party recordings or samples.",
+    "musicBpm": 108,
+    "musicSha256": "0c0032ecf93f24fdc48ee5a4344bb7ee907fafb06a4b3219fad6a4cf3d9cd02f"
+  }
+}

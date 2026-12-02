@@ -1,0 +1,301 @@
+[
+  {
+    "id": "hook",
+    "section": "WARREN BUFFETT • MỘT DI SẢN ĐỂ LẠI",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Warren Buffett:\nhuyền thoại đầu tư.",
+        "value": "96 TUỔI",
+        "label": "MỘT DI SẢN KINH DOANH & THIỆN NGUYỆN",
+        "detail": "Khép lại cuộc đời một tượng đài đầu tư.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "96",
+          "TUỔI • HUYỀN THOẠI ĐẦU TƯ"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "khép lại",
+        "title": "Kinh doanh kiệt xuất.\nTấm lòng thiện nguyện.",
+        "value": "DI SẢN ĐỂ LẠI",
+        "label": "TÀI CHÍNH • KINH DOANH • NHÂN ÁI",
+        "detail": "Một cuộc đời được nhắc nhớ bởi nhiều giá trị.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "DI SẢN",
+          "KINH DOANH & THIỆN NGUYỆN"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      }
+    ]
+  },
+  {
+    "id": "announcement",
+    "section": "THÔNG BÁO TỪ BERKSHIRE HATHAWAY",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Thông báo chính thức\nngày 1/12.",
+        "value": "01 / 12",
+        "label": "BERKSHIRE HATHAWAY",
+        "detail": "Thông tin về sự ra đi của Warren Buffett.",
+        "graphic": "cards",
+        "nodes": [
+          "01 / 12",
+          "BERKSHIRE HATHAWAY",
+          "WARREN BUFFETT",
+          "96 TUỔI"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "ông Warren Buffett",
+        "title": "Một trong những\nnhà đầu tư vĩ đại.",
+        "value": "WARREN BUFFETT",
+        "label": "MỘT CUỘC ĐỜI • MỘT DI SẢN",
+        "detail": "Chân dung nhà đầu tư gắn liền với Berkshire Hathaway.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "ĐẦU TƯ",
+          "MỘT DI SẢN TÀI CHÍNH"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      }
+    ]
+  },
+  {
+    "id": "berkshire",
+    "section": "HÀNH TRÌNH XÂY DỰNG BERKSHIRE",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "“Nhà tiên tri xứ Omaha”\nvà hành trình Berkshire.",
+        "value": "XỨ OMAHA",
+        "label": "WARREN BUFFETT • BERKSHIRE HATHAWAY",
+        "detail": "Một sự nghiệp gắn với việc xây dựng doanh nghiệp.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "OMAHA",
+          "BERKSHIRE HATHAWAY"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "từ một công ty",
+        "title": "Từ công ty dệt may\ngặp nhiều khó khăn.",
+        "value": "KHỞI ĐẦU DỆT MAY",
+        "label": "HÀNH TRÌNH CỦA BERKSHIRE HATHAWAY",
+        "detail": "Nền tảng ban đầu trước khi trở thành tập đoàn.",
+        "graphic": "factory",
+        "nodes": [
+          "KHỞI ĐẦU TỪ CÔNG TY DỆT MAY",
+          "BERKSHIRE HATHAWAY"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "vươn lên thành",
+        "title": "Vươn lên thành tập đoàn\nhơn 1.000 tỷ USD.",
+        "value": "HƠN 1.000 TỶ USD",
+        "label": "GIÁ TRỊ TẬP ĐOÀN ĐƯỢC NÊU",
+        "detail": "Đây là giá trị Berkshire, không phải tài sản cá nhân.",
+        "graphic": "comparison",
+        "nodes": [
+          "KHỞI ĐẦU",
+          "TẬP ĐOÀN"
+        ],
+        "values": [],
+        "metrics": [
+          "DỆT MAY",
+          ">1.000 TỶ"
+        ],
+        "tone": "accent",
+        "note": "GIÁ TRỊ BERKSHIRE HATHAWAY • ĐƠN VỊ USD"
+      }
+    ]
+  },
+  {
+    "id": "philosophy",
+    "section": "GẦN 200 DOANH NGHIỆP • ĐẦU TƯ GIÁ TRỊ",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Gần 200 doanh nghiệp\ntrên nhiều lĩnh vực.",
+        "value": "GẦN 200",
+        "label": "DOANH NGHIỆP THUỘC TẬP ĐOÀN",
+        "detail": "Một hệ thống kinh doanh trải rộng nhiều lĩnh vực.",
+        "graphic": "cards",
+        "nodes": [
+          "GẦN 200",
+          "DOANH NGHIỆP",
+          "ĐA LĨNH VỰC",
+          "BERKSHIRE"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "ông nổi tiếng",
+        "title": "Triết lý đầu tư giá trị\nbền bỉ theo thời gian.",
+        "value": "ĐẦU TƯ GIÁ TRỊ",
+        "label": "TRIẾT LÝ GẮN LIỀN VỚI WARREN BUFFETT",
+        "detail": "Dấu ấn trong cách tiếp cận đầu tư.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "ĐẦU TƯ\nGIÁ TRỊ",
+          "BỀN BỈ THEO THỜI GIAN"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "cùng phong cách",
+        "title": "Thẳng thắn. Giản dị.\nGần gũi khi chia sẻ.",
+        "value": "PHONG CÁCH GIẢN DỊ",
+        "label": "DẤU ẤN CÁ NHÂN CỦA WARREN BUFFETT",
+        "detail": "Những nét riêng được nhiều người nhớ tới.",
+        "graphic": "cards",
+        "nodes": [
+          "THẲNG THẮN",
+          "GIẢN DỊ",
+          "GẦN GŨI",
+          "CHIA SẺ"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      }
+    ]
+  },
+  {
+    "id": "philanthropy",
+    "section": "DI SẢN THIỆN NGUYỆN",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Di sản vượt ra\nngoài thương trường.",
+        "value": "LÒNG NHÂN ÁI",
+        "label": "ĐẦU TƯ & THIỆN NGUYỆN",
+        "detail": "Một dấu ấn khác trong cuộc đời Warren Buffett.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "NHÂN ÁI",
+          "DI SẢN THIỆN NGUYỆN"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "khi quyên góp",
+        "title": "Quyên góp cổ phiếu\ncho các quỹ từ thiện.",
+        "value": "CỔ PHIẾU BERKSHIRE",
+        "label": "TÀI SẢN ĐƯỢC QUYÊN GÓP",
+        "detail": "Giá trị cổ phiếu quyên góp được nêu hơn 76 tỷ USD.",
+        "graphic": "flow",
+        "nodes": [
+          "BERKSHIRE",
+          "QUỸ TỪ THIỆN",
+          "CỔ PHIẾU",
+          "QUYÊN GÓP",
+          "NHÂN ÁI"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "trị giá hơn 76",
+        "title": "Hơn 76 tỷ USD\ncổ phiếu quyên góp.",
+        "value": "HƠN 76 TỶ USD",
+        "label": "CỔ PHIẾU CHO CÁC QUỸ TỪ THIỆN",
+        "detail": "Không chỉ là thành công trên thương trường.",
+        "graphic": "flow",
+        "nodes": [
+          "CỔ PHIẾU",
+          "QUỸ TỪ THIỆN",
+          "BERKSHIRE",
+          "THIỆN NGUYỆN",
+          "DI SẢN"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      }
+    ]
+  },
+  {
+    "id": "legacy",
+    "section": "TRUYỀN CẢM HỨNG CHO ĐI",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "Truyền cảm hứng\ncho đi phần lớn tài sản.",
+        "value": "CẢM HỨNG CHO ĐI",
+        "label": "TÁC ĐỘNG VƯỢT NGOÀI THƯƠNG TRƯỜNG",
+        "detail": "Lan tỏa tinh thần thiện nguyện trên toàn cầu.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "CHO ĐI",
+          "TRUYỀN CẢM HỨNG THIỆN NGUYỆN"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      },
+      {
+        "anchor": "cam kết cho đi",
+        "title": "Warren Buffett:\nkinh doanh và nhân ái.",
+        "value": "DI SẢN ĐỂ LẠI",
+        "label": "ĐẦU TƯ GIÁ TRỊ • LÒNG NHÂN ÁI",
+        "detail": "Một di sản được nhớ tới cả trên thương trường và trong thiện nguyện.",
+        "graphic": "portrait",
+        "nodes": [
+          "WARREN BUFFETT",
+          "DI SẢN",
+          "KINH DOANH & LÒNG NHÂN ÁI"
+        ],
+        "values": [],
+        "metrics": [],
+        "tone": "accent",
+        "note": "ĐỒ HỌA MINH HỌA"
+      }
+    ]
+  }
+]
