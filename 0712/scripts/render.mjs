@@ -13,7 +13,9 @@ const composition = await selectComposition({ serveUrl, id: 'VNIndexDecember2026
 const timeline = JSON.parse(fs.readFileSync('out/timing-report-0712.json', 'utf8'));
 console.log(JSON.stringify({ frames: composition.durationInFrames, seconds: composition.durationInFrames / composition.fps, width: composition.width, height: composition.height }));
 if (process.argv.includes('--stills')) {
-  const frames = [55, ...timeline.scenes.flatMap(s => [Math.min(s.to - 1, s.from + 60), Math.max(s.from, s.to - 12)]), composition.durationInFrames - 1];
+  const voice = JSON.parse(fs.readFileSync('src/data/voiceover.json', 'utf8'));
+  const ldr = voice.scenes.find(s => s.id === 'liquidity').words.find(w => w.text === 'LDR');
+  const frames = [Math.round((ldr.start + .2) * composition.fps) + 24, 55, ...timeline.scenes.flatMap(s => [Math.min(s.to - 1, s.from + 60), Math.max(s.from, s.to - 12)]), composition.durationInFrames - 1];
   for (const frame of [...new Set(frames)]) {
     await renderStill({ serveUrl, composition, browserExecutable, frame, scale: .5, imageFormat: 'png', output: `out/frame-${frame}.png` });
     console.log('Preview', frame);

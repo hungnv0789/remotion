@@ -22,6 +22,7 @@ export const SceneCard: FC<SceneProps & { index: number }> = ({ index, ...props 
   const color = theme[shot.tone || 'accent'];
   const zoom = interpolate(sub,[0,8,shotFrames-1],[1.035,1,1.016],CLAMP);
   const pulse = interpolate(f-at(scene,shot.focus || '',0),[0,7,18],[1,1.1,1],CLAMP);
+  const displayValue = shot.counter ? `${new Intl.NumberFormat('vi-VN', { maximumFractionDigits: shot.counter.decimals ?? 0 }).format(shot.counter.target * interpolate(local, [0, 23], [0, 1], CLAMP))}${shot.counter.suffix}` : shot.value;
   const metricScale = index===0 && phase===0 ? pulse : .94+entry*.06;
   return <div style={{ position: 'relative' }}>
     <div style={{ position: 'absolute', top: -33, right: 0, display: 'flex', gap: 8 }}>{shots.map((_,i) => <div key={i} style={{ width: i===phase?54:18, height: 5, borderRadius: 6, background: i===phase?color:theme.border }} />)}</div>
@@ -31,7 +32,7 @@ export const SceneCard: FC<SceneProps & { index: number }> = ({ index, ...props 
         <NewsGraphics shot={shot} theme={theme} color={color} frame={local} beat={beat} />
       </div>
       <div style={{ padding: '24px 28px', marginTop: 26, background: theme.panel, border: `2px solid ${color}35`, borderLeft: `7px solid ${color}`, borderRadius: 22 }}>
-        <div style={{ fontSize: shot.value.length>19 ? 44 : shot.value.length>14 ? 55 : shot.value.length>9 ? 70 : 104, fontWeight: 800, lineHeight: 1.15, letterSpacing: -3, color, transform: `scale(${metricScale})`, transformOrigin: 'left center', whiteSpace: 'nowrap' }}>{shot.value}</div>
+        <div style={{ fontSize: shot.value.length>19 ? 44 : shot.value.length>14 ? 55 : shot.value.length>9 ? 70 : 104, fontWeight: 800, lineHeight: 1.15, letterSpacing: -3, color, transform: `scale(${metricScale})`, transformOrigin: 'left center', whiteSpace: 'nowrap' }}>{displayValue}</div>
         <div style={{ fontSize: 22, lineHeight: 1.5, fontWeight: 700, color: theme.muted, marginTop: 14 }}>{shot.label}</div>
       </div>
       <div style={{ fontSize: 29, lineHeight: 1.45, marginTop: 24, fontWeight: 600, color: index===copy.scenes.length-1 ? theme.accent : theme.text }}>{shot.detail}</div>

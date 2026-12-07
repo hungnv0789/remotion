@@ -21,12 +21,12 @@ import '@fontsource/be-vietnam-pro/vietnamese-700.css';
 import '@fontsource/be-vietnam-pro/latin-800.css';
 import '@fontsource/be-vietnam-pro/vietnamese-800.css';
 import type { VideoProps } from './config';
-import { buildCaptionCues, buildTimeline } from './timing';
+import { at, buildCaptionCues, buildTimeline } from './timing';
 import { CLAMP, mediaSource } from './components/UI';
 import { Captions } from './components/Captions';
-import { HookScene, TariffsScene, SelloffScene, ReboundScene, ExperienceScene, TaxScopeScene, SupportScene, ClosingScene } from './scenes';
+import { HookScene, SeasonalityScene, MoneyScene, FedScene, LiquidityScene, LevelsScene, StrategyScene, ClosingScene } from './scenes';
 
-const SCENES = [HookScene, TariffsScene, SelloffScene, ReboundScene, ExperienceScene, TaxScopeScene, SupportScene, ClosingScene] as const;
+const SCENES = [HookScene, SeasonalityScene, MoneyScene, FedScene, LiquidityScene, LevelsScene, StrategyScene, ClosingScene] as const;
 const clock = (seconds: number) =>
   `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
 
@@ -40,7 +40,7 @@ export const MainVideo: FC<VideoProps> = (props) => {
   useEffect(() => {
     Promise.all(
       [400, 500, 600, 700, 800].map((weight) =>
-        document.fonts.load(`${weight} 32px "Be Vietnam Pro"`, 'VN-Index chứng khoán thuế quan phục hồi dòng tiền'),
+        document.fonts.load(`${weight} 32px "Be Vietnam Pro"`, 'VN-Index chứng khoán thanh khoản phục hồi dòng tiền'),
       ),
     )
       .then(() => continueRender(fontHandle))
@@ -192,6 +192,13 @@ export const MainVideo: FC<VideoProps> = (props) => {
         const speaking = cues.some((cue) => f >= cue.start - 4 && f <= cue.end + 4);
         return audio.musicVolume * fade * (speaking ? audio.musicDuck : 1);
       }} />
+      {['97.700', '1.640', '1.720'].map((phrase) => {
+        const scene = timeline.find((item) => at(item, phrase, -1) >= 0);
+        if (!scene) return null;
+        return <Sequence key={phrase} name={`Whoosh ${phrase}`} from={scene.from + at(scene, phrase)} durationInFrames={Math.ceil(fps * .45)}>
+          <Html5Audio src={mediaSource(audio.whoosh)} volume={audio.whooshVolume} />
+        </Sequence>;
+      })}
       <Sequence from={0} durationInFrames={Math.ceil(fps * .7)} name="News sting">
         <Html5Audio src={mediaSource(audio.sting)} volume={audio.stingVolume} />
       </Sequence>

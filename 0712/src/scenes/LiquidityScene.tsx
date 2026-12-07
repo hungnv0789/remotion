@@ -1,5 +1,4 @@
 import type { FC } from 'react';
 import type { SceneProps } from '../timing';
 import { SceneCard } from '../components/SceneCard';
-
-export const TariffsScene: FC<SceneProps> = props => <SceneCard {...props} index={1} />;
+export const LiquidityScene: FC<SceneProps> = (props) => <SceneCard {...props} index={4} />;

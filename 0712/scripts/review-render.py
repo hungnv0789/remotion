@@ -4,7 +4,12 @@ from pathlib import Path
 from PIL import Image,ImageDraw
 ROOT=Path(__file__).resolve().parents[1];out=ROOT/'out';ff=ROOT/'node_modules/@remotion/compositor-linux-x64-gnu/ffmpeg'
 timeline=json.loads((out/'timing-report-0712.json').read_text());last=timeline['durationInFrames']-1
-frames=list(dict.fromkeys([54,*[min(last,s['from']+110) for s in timeline['scenes']],last]))
+record=json.loads((ROOT/'src/data/voiceover.json').read_text())
+extra=[]
+for token in ['LDR','97.700','1.640','1.720','Đây']:
+ word=next(w for scene in record['scenes'] for w in scene['words'] if w['text']==token)
+ extra.append(round((word['start']+.2)*30)+24)
+frames=list(dict.fromkeys([*extra,54,*[min(last,s['from']+110) for s in timeline['scenes']],last]))
 canvas=Image.new('RGB',(1080,math.ceil(len(frames)/4)*510),'#eee6f7');draw=ImageDraw.Draw(canvas)
 for i,frame in enumerate(frames):
  target=out/f'encoded-frame-{frame}.png'

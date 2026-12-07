@@ -5,8 +5,9 @@ import mix from '../public/audio/0712/mix-calibration.json';
 export const VIDEO = { fps: 30, width: 1080, height: 1920 } as const;
 export const SCENE_IDS = editorial.map(scene => scene.id);
 export type SceneId = (typeof SCENE_IDS)[number];
-export type GraphicKind = 'flow' | 'bars' | 'line' | 'cards' | 'timeline' | 'comparison' | 'chip' | 'globe' | 'factory' | 'donut' | 'gold' | 'quotes' | 'tariffs' | 'support';
+export type GraphicKind = 'flow' | 'bars' | 'line' | 'cards' | 'timeline' | 'comparison' | 'chip' | 'globe' | 'factory' | 'donut' | 'gold' | 'quotes' | 'tariffs' | 'support' | 'bank' | 'zones' | 'ldr';
 export type Shot = {
+  counter?: { target: number; suffix: string; decimals?: number };
   anchor: string;
   title: string;
   value: string;
@@ -24,7 +25,7 @@ export type Shot = {
 
 export const defaultProps = {
   brand: 'TÀI CHÍNH • CHỨNG KHOÁN',
-  issue: '29 / 11',
+  issue: 'THÁNG 12 / 2026',
   showCaptions: true,
   theme: {
     background: '#F8F3FD', panel: '#FFFFFF', text: '#2B163E',
@@ -35,22 +36,22 @@ export const defaultProps = {
     voiceover: recording.audioSrc, playbackRate: 1, volume: .82,
     music: 'audio/0712/finance-news.wav', musicVolume: mix.musicVolume,
     musicDuck: mix.duckFactor, sting: 'audio/0712/news-sting.wav',
-    stingVolume: .22, source: '0712.mp3',
+    stingVolume: .22, whoosh: 'audio/0712/whoosh.wav', whooshVolume: .12, source: '0712.mp3',
   },
   timing: {
     voiceoverStartSeconds: .2, endingHoldSeconds: .8,
     audioDurationSeconds: recording.durationSeconds, recording,
   },
-  production: { shotSeconds: 3 },
+  production: { shotSeconds: 2 },
   assets: [{
     id: 'news-graphics', source: 'src/components/NewsGraphics.tsx',
     license: 'Original SVG/React stock-market news illustrations',
   }],
   copy: {
     sections: editorial.map(scene => scene.section),
-    footer: 'VN-INDEX / THUẾ QUAN / DÒNG TIỀN',
-    keywords: ['VN-Index', '3,42%', '1,49%', '35%', '20%', '1.600', 'thuế', 'đàm', 'phán', 'dòng', 'tiền'],
-    ticker: 'VN-INDEX  •  THUẾ QUAN  •  ĐÀM PHÁN  •  VÙNG HỖ TRỢ  •  DÒNG TIỀN  •  ',
+    footer: 'VN-INDEX / THANH KHOẢN / KỊCH BẢN',
+    keywords: ['VN-Index', 'LDR', 'Fed', '97.700', '1.640', '1.720', 'thanh', 'khoản', 'dòng', 'tiền'],
+    ticker: 'VN-INDEX  •  THÁNG 12 / 2026  •  THANH KHOẢN  •  VÙNG HỖ TRỢ  •  DÒNG TIỀN  •  ',
     scenes: editorial.map(scene => scene.shots) as Shot[][],
   },
 };

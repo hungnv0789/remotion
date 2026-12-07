@@ -1,0 +1,14 @@
+{
+  "typecheck": "passed",
+  "testsPassed": 11,
+  "video": "out/0712.mp4",
+  "videoFrames": 2515,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "captionCues": 30,
+  "visualReview": "Inspected stills and encoded MP4 frames including LDR definition, critical numbers, notice, and final frame.",
+  "voiceCorrelationMinimum": 0.9984507168297139,
+  "maximumMusicRelativeToVoiceDb": -25.078279584659306,
+  "clippedSamples": 0
+}

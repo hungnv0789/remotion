@@ -30,4 +30,8 @@ manifest={**tts,'sourceFile':'0712.mp3','sourceSha256':record['sourceSha256'],'d
 music(duration+1,audio/'finance-news.wav')
 sr=24000;t=np.arange(round(.7*sr))/sr
 write_wav(audio/'news-sting.wav',(.045*np.sin(2*np.pi*(650*t+900*t*t))*np.sin(np.pi*t/.7)**2+.07*np.sin(2*np.pi*65*t)*np.exp(-t*12)),sr)
+t=np.arange(round(.45*sr))/sr
+rng=np.random.default_rng(712)
+whoosh=(.018*rng.normal(size=len(t))+.045*np.sin(2*np.pi*(550*t+1400*t*t)))*np.sin(np.pi*t/.45)**2
+write_wav(audio/'whoosh.wav',whoosh,sr)
 print(json.dumps({'audioDurationSeconds':duration,'alignmentMatchRatio':ratio,'words':cursor},ensure_ascii=False))

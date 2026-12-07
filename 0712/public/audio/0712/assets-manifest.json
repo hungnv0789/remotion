@@ -1,0 +1,42 @@
+[
+  {
+    "path": "audio/0712/0712.mp3",
+    "bytes": 1657484,
+    "sha256": "670a9aa8b11a015e37a47ae76e5a4ce25e8600b345a28adef55555f0ee8b3dc8"
+  },
+  {
+    "path": "audio/0712/finance-news.wav",
+    "bytes": 8045312,
+    "sha256": "2afbd01e632145eb298c5f9cc5f58365a6430592a3c7109cfd3b1f9b7659dc6a"
+  },
+  {
+    "path": "audio/0712/mix-calibration.json",
+    "bytes": 556,
+    "sha256": "a0c5a4c2b35cac0b7b8898141ed6815bba17111a60a70aea46ea6f0da40645c0"
+  },
+  {
+    "path": "audio/0712/news-sting.wav",
+    "bytes": 33644,
+    "sha256": "3e81efeb7829f76ff0a6b73837443fde1a33dd8825936e5581942f94fb38e0a1"
+  },
+  {
+    "path": "audio/0712/production-manifest.json",
+    "bytes": 1709,
+    "sha256": "554c29ff508d030c1f5091089d180e317c776ce633c8659e445d285e9b1d0f4c"
+  },
+  {
+    "path": "audio/0712/tts-manifest.json",
+    "bytes": 652,
+    "sha256": "3658374b3dc214cb7d7e7f2c0fe018d153db048e8f02cf656a2b87238b0b92b8"
+  },
+  {
+    "path": "audio/0712/voiceover.wav",
+    "bytes": 7949348,
+    "sha256": "4870844ef7990022f3701857efa55adbde2e2e1a58afdfe24c05d620cd8c190b"
+  },
+  {
+    "path": "audio/0712/whoosh.wav",
+    "bytes": 21644,
+    "sha256": "1ec72872237f95a31fd4842598d76467e2efce751de1ecfe5ad1e440faaf07fd"
+  }
+]

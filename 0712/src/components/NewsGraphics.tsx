@@ -11,6 +11,7 @@ export const NewsGraphics: FC<{ shot: Shot; theme: Theme; color: string; frame: 
   const max = Math.max(1, ...values);
   const metricColor = (index: number) => {
     const value = shot.metrics[index] || '';
+    if (shot.tone === 'danger') return index === 0 ? theme.teal : theme.danger;
     return /^[−-]/.test(value) ? theme.danger : /^\+/.test(value) ? theme.teal : index === 0 ? color : theme.teal;
   };
   const Label = ({ x, y, text, size = 25, fill = theme.text }: { x: number; y: number; text: string; size?: number; fill?: string }) => <text x={x} y={y} fill={fill} fontSize={size} textAnchor="middle" fontWeight={700}>{text}</text>;
@@ -114,6 +115,39 @@ export const NewsGraphics: FC<{ shot: Shot; theme: Theme; color: string; frame: 
         <rect x={653} y={81+i*64} width={153} height={38} rx={10} fill={`${color}12`}/>
         <text x={730} y={109+i*64} textAnchor="middle" fill={color} fontSize={29} fontWeight={800}>{shot.metrics[i]||''}</text>
       </g>)}
+    </g>}
+
+    {shot.graphic === 'bank' && <g>
+      <path d="M190 150L440 47L690 150Z" fill={`${color}18`} stroke={color} strokeWidth={5}/>
+      <Label x={440} y={119} text={labels[0] || ''} size={40} fill={color}/>
+      {[0,1,2,3,4].map(i=><g key={i}><rect x={210+i*93} y={165} width={42} height={145} rx={7} fill={color} opacity={.65+.25*Math.sin(frame/15+i)}/></g>)}
+      <path d="M177 329H705M160 350H722" stroke={color} strokeWidth={14} strokeLinecap="round"/>
+      <Label x={440} y={390} text={shot.metrics[0] || labels[1] || ''} size={30} fill={color}/>
+    </g>}
+    {shot.graphic === 'ldr' && <g>
+      <rect x={155} y={65} width={570} height={220} rx={24} fill="white" stroke={color} strokeWidth={2}/>
+      <Label x={440} y={135} text={labels[0]} size={36} fill={color}/>
+      <path d="M215 165H665" stroke={color} strokeWidth={4}/>
+      <Label x={440} y={226} text={labels[1]} size={36}/>
+      <Label x={440} y={358} text="LDR = CHO VAY / TIỀN GỬI" size={31} fill={color}/>
+      <circle cx={110} cy={177} r={10} fill={color} opacity={.5+.5*Math.sin(frame/10)}/>
+      <circle cx={770} cy={177} r={10} fill={color} opacity={.5+.5*Math.cos(frame/10)}/>
+    </g>}
+    {shot.graphic === 'zones' && <g>
+      <rect x={55} y={65} width={770} height={70} rx={10} fill="#E9BC4C22"/>
+      <path d="M55 100H825" stroke="#BB8B20" strokeWidth={2} strokeDasharray="9 8"/>
+      <text x={76} y={90} fontSize={22} fontWeight={700} fill="#8C6411">KHÁNG CỰ</text>
+      <text x={800} y={117} textAnchor="end" fontSize={30} fontWeight={800} fill="#8C6411">{shot.metrics[1]}</text>
+      <rect x={55} y={214} width={770} height={70} rx={10} fill={`${theme.teal}15`}/>
+      <path d="M55 250H825" stroke={theme.teal} strokeWidth={2} strokeDasharray="9 8"/>
+      <text x={76} y={242} fontSize={22} fontWeight={700} fill={theme.teal}>HỖ TRỢ</text>
+      <text x={800} y={272} textAnchor="end" fontSize={30} fontWeight={800} fill={theme.teal}>{shot.metrics[0]}</text>
+      <path d="M95 159L177 179L255 168L328 215L390 244" fill="none" stroke={theme.accent} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1-progress}/>
+      <path d="M390 244Q470 184 550 143" fill="none" stroke={theme.teal} strokeWidth={6} strokeDasharray="8 7" opacity={progress}/>
+      <path d="M390 244Q470 302 540 335" fill="none" stroke={theme.danger} strokeWidth={6} strokeDasharray="8 7" opacity={progress}/>
+      <Label x={590} y={180} text="GIỮ VỮNG?" size={21} fill={theme.teal}/>
+      <Label x={590} y={366} text="PHÁ VỠ?" size={21} fill={theme.danger}/>
+      <text x={76} y={381} fontSize={19} fill={theme.muted}>KỊCH BẢN MINH HỌA • KHÔNG PHẢI DỮ LIỆU GIÁ</text>
     </g>}
 
     {shot.graphic === 'support' && <g>
