@@ -1,0 +1,15 @@
+{
+  "status": "awaiting_user_review",
+  "renderAuthorizedAfter": "User approval of the generated MP3",
+  "targetVideoSeconds": [
+    75,
+    90
+  ],
+  "requiredSpokenNotice": "Đây là quan điểm cá nhân, không phải khuyến nghị đầu tư.",
+  "reviewFile": "out/0712-voice-review-v1.mp3",
+  "sourceSha256": "df30b454d9f8504d1079965cacf3a8d6e14c894527d4dc54556d69a1a1f45220",
+  "durationSeconds": 78.9418125,
+  "ttsPreset": "Ngọc Huyền",
+  "peak": 0.8265326023101807,
+  "approvalReceived": false
+}

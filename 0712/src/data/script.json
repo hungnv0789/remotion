@@ -1,0 +1,78 @@
+[
+  {
+    "id": "hook",
+    "text": "VN-Index đã giảm 3 tháng liên tiếp. Nhưng tháng 12 này có thể mở ra cơ hội phục hồi đáng chú ý!",
+    "speech": "vi en in đếch đã giảm ba tháng liên tiếp. Nhưng tháng mười hai này có thể mở ra cơ hội phục hồi đáng chú ý!",
+    "speechParts": [
+      "vi en in đếch đã giảm ba tháng liên tiếp.",
+      "Nhưng tháng mười hai này có thể mở ra cơ hội phục hồi đáng chú ý!"
+    ]
+  },
+  {
+    "id": "seasonality",
+    "text": "Trong 10 năm gần nhất, tháng 12 có xác suất tăng khoảng 60%, sinh lời bình quân 1,65%. Đặc biệt, tháng 12 đã tăng 3 năm liên tiếp!",
+    "speech": "Trong mười năm gần nhất, tháng mười hai có xác suất tăng khoảng sáu mươi phần trăm, sinh lời bình quân một phẩy sáu mươi lăm phần trăm. Đặc biệt, tháng mười hai đã tăng ba năm liên tiếp!",
+    "speechParts": [
+      "Trong mười năm gần nhất, tháng mười hai có xác suất tăng khoảng sáu mươi phần trăm, sinh lời bình quân một phẩy sáu mươi lăm phần trăm.",
+      "Đặc biệt, tháng mười hai đã tăng ba năm liên tiếp!"
+    ]
+  },
+  {
+    "id": "money",
+    "text": "Động lực đầu tiên là dòng tiền. Sau điều chỉnh sâu, định giá hấp dẫn hơn có thể hút tiền bắt đáy. Thị trường quốc tế cũng có dấu hiệu phục hồi.",
+    "speech": "Động lực đầu tiên là dòng tiền. Sau điều chỉnh sâu, định giá hấp dẫn hơn có thể hút tiền bắt đáy. Thị trường quốc tế cũng có dấu hiệu phục hồi.",
+    "speechParts": [
+      "Động lực đầu tiên là dòng tiền.",
+      "Sau điều chỉnh sâu, định giá hấp dẫn hơn có thể hút tiền bắt đáy.",
+      "Thị trường quốc tế cũng có dấu hiệu phục hồi."
+    ]
+  },
+  {
+    "id": "fed",
+    "text": "Tiếp theo là Fed, với cuộc họp ngày 8 và 9 tháng 12. Việc làm Mỹ suy yếu, kỳ vọng lạm phát hạ nhiệt có thể khiến Fed chậm lại hoặc tạm dừng tăng lãi suất.",
+    "speech": "Tiếp theo là Phét, với cuộc họp ngày tám và chín tháng mười hai. Việc làm Mỹ suy yếu, kỳ vọng lạm phát hạ nhiệt có thể khiến Phét chậm lại hoặc tạm dừng tăng lãi suất.",
+    "speechParts": [
+      "Tiếp theo là Phét, với cuộc họp ngày tám và chín tháng mười hai.",
+      "Việc làm Mỹ suy yếu, kỳ vọng lạm phát hạ nhiệt có thể khiến Phét chậm lại hoặc tạm dừng tăng lãi suất."
+    ]
+  },
+  {
+    "id": "liquidity",
+    "text": "Trong nước, NHNN hỗ trợ thanh khoản. Hai đợt hoán đổi ngoại tệ đầu tháng 11 và đầu tháng 12 bơm gần 97.700 tỷ đồng, kỳ hạn 6 tháng. Trần LDR từ 85% lên 95%, mở thêm dư địa cho vay.",
+    "speech": "Trong nước, Ngân hàng Nhà nước hỗ trợ thanh khoản. Hai đợt hoán đổi ngoại tệ đầu tháng mười một và đầu tháng mười hai bơm gần chín mươi bảy nghìn bảy trăm tỷ đồng, kỳ hạn sáu tháng. Trần Lờ Đê Rờ từ tám mươi lăm phần trăm lên chín mươi lăm phần trăm, mở thêm dư địa cho vay.",
+    "speechParts": [
+      "Trong nước, Ngân hàng Nhà nước hỗ trợ thanh khoản.",
+      "Hai đợt hoán đổi ngoại tệ đầu tháng mười một và đầu tháng mười hai bơm gần chín mươi bảy nghìn bảy trăm tỷ đồng, kỳ hạn sáu tháng.",
+      "Trần Lờ Đê Rờ từ tám mươi lăm phần trăm lên chín mươi lăm phần trăm, mở thêm dư địa cho vay."
+    ]
+  },
+  {
+    "id": "levels",
+    "text": "Hỗ trợ ngắn hạn của VN-Index là 1.620 đến 1.640 điểm. Nếu giữ vững, chỉ số có thể hướng tới kháng cự mạnh 1.710 đến 1.720 điểm.",
+    "speech": "Hỗ trợ ngắn hạn của vi en in đếch là một nghìn sáu trăm hai mươi đến một nghìn sáu trăm bốn mươi điểm. Nếu giữ vững, chỉ số có thể hướng tới kháng cự mạnh một nghìn bảy trăm mười đến một nghìn bảy trăm hai mươi điểm.",
+    "speechParts": [
+      "Hỗ trợ ngắn hạn của vi en in đếch là một nghìn sáu trăm hai mươi đến một nghìn sáu trăm bốn mươi điểm.",
+      "Nếu giữ vững, chỉ số có thể hướng tới kháng cự mạnh một nghìn bảy trăm mười đến một nghìn bảy trăm hai mươi điểm."
+    ]
+  },
+  {
+    "id": "strategy",
+    "text": "Nếu giữ hỗ trợ, có thể cân nhắc nâng tỷ trọng cổ phiếu lên 30 đến 50%. Nếu thủng vùng 1.580 đến 1.600 điểm, ưu tiên giảm rủi ro và chờ cân bằng mới.",
+    "speech": "Nếu giữ hỗ trợ, có thể cân nhắc nâng tỷ trọng cổ phiếu lên ba mươi đến năm mươi phần trăm. Nếu thủng vùng một nghìn năm trăm tám mươi đến một nghìn sáu trăm điểm, ưu tiên giảm rủi ro và chờ cân bằng mới.",
+    "speechParts": [
+      "Nếu giữ hỗ trợ, có thể cân nhắc nâng tỷ trọng cổ phiếu lên ba mươi đến năm mươi phần trăm.",
+      "Nếu thủng vùng một nghìn năm trăm tám mươi đến một nghìn sáu trăm điểm, ưu tiên giảm rủi ro và chờ cân bằng mới."
+    ]
+  },
+  {
+    "id": "closing",
+    "text": "Tháng 12 có thể có cơ hội, nhưng hồi kỹ thuật chưa hẳn là xu hướng tăng mới. Đây là quan điểm cá nhân, không phải khuyến nghị đầu tư. Bạn nghĩ VN-Index sẽ chạm 1.720 điểm hay còn điều chỉnh? Bình luận dự đoán của bạn nhé!",
+    "speech": "Tháng 12 có thể có cơ hội, nhưng hồi kỹ thuật chưa hẳn là xu hướng tăng mới. Đây là quan điểm cá nhân, không phải khuyến nghị đầu tư. Bạn nghĩ vi en in đếch sẽ chạm một nghìn bảy trăm hai mươi điểm hay còn điều chỉnh? Bình luận dự đoán của bạn nhé!",
+    "speechParts": [
+      "Tháng 12 có thể có cơ hội, nhưng hồi kỹ thuật chưa hẳn là xu hướng tăng mới.",
+      "Đây là quan điểm cá nhân, không phải khuyến nghị đầu tư.",
+      "Bạn nghĩ vi en in đếch sẽ chạm một nghìn bảy trăm hai mươi điểm hay còn điều chỉnh?",
+      "Bình luận dự đoán của bạn nhé!"
+    ]
+  }
+]
