@@ -2,8 +2,15 @@
   "name": "financial-news-0912",
   "version": "1.0.0",
   "private": true,
-  "description": "Vietnamese stock valuation explainer; voice review stage",
+  "description": "Portrait stock valuation explainer synchronized to approved Ngọc Huyền speech",
   "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "captions": "tsx scripts/export-captions.ts",
+    "previews": "npm run captions && node scripts/render.mjs --stills",
+    "render": "npm run captions && node scripts/render.mjs",
+    "still": "remotion still src/index.ts StockValuation0912 out/preview.png --frame=60",
     "voice": "python scripts/generate-speech.py --voice \"Ngọc Huyền\" --tempo 1.08 --threads 3"
   },
   "dependencies": {

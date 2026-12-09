@@ -1,6 +1,6 @@
 {
-  "status": "awaiting_user_review",
-  "approvalReceived": false,
+  "status": "completed",
+  "approvalReceived": true,
   "renderAuthorizedAfter": "User approval of the generated MP3, per the earlier user instruction to pause after speech generation.",
   "reviewFile": "out/0912-voice-review-v1.mp3",
   "sourceSha256": "d59063c0acf1b792d8f5a580a90c259e98071c0185bc158e88d6f7a067e50256",
@@ -11,5 +11,8 @@
   ],
   "ttsPreset": "Ngọc Huyền",
   "peak": 0.8279509544372559,
-  "videoRendered": false
+  "videoRendered": true,
+  "videoFile": "out/0912.mp4",
+  "captionsFile": "out/0912.srt",
+  "videoDurationSeconds": 65.9
 }
