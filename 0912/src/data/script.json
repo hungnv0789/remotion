@@ -1,0 +1,77 @@
+[
+  {
+    "id": "hook",
+    "text": "Một cổ phiếu giá 10.000 đồng có chắc rẻ hơn cổ phiếu 100.000 đồng? Chưa chắc! Sai lầm này khiến nhiều người mua nhầm cổ phiếu!",
+    "speech": "Một cổ phiếu giá mười nghìn đồng có chắc rẻ hơn cổ phiếu một trăm nghìn đồng? Chưa chắc! Sai lầm này khiến nhiều người mua nhầm cổ phiếu!",
+    "speechParts": [
+      "Một cổ phiếu giá mười nghìn đồng có chắc rẻ hơn cổ phiếu một trăm nghìn đồng?",
+      "Chưa chắc!",
+      "Sai lầm này khiến nhiều người mua nhầm cổ phiếu!"
+    ]
+  },
+  {
+    "id": "share",
+    "text": "Giá một cổ phiếu chỉ là giá của một phần doanh nghiệp. Điều cần hỏi là bạn trả bao nhiêu cho lợi nhuận tạo ra.",
+    "speech": "Giá một cổ phiếu chỉ là giá của một phần doanh nghiệp. Điều cần hỏi là bạn trả bao nhiêu cho lợi nhuận tạo ra.",
+    "speechParts": [
+      "Giá một cổ phiếu chỉ là giá của một phần doanh nghiệp.",
+      "Điều cần hỏi là bạn trả bao nhiêu cho lợi nhuận tạo ra."
+    ]
+  },
+  {
+    "id": "pe",
+    "text": "Trước hết, nhìn vào P/E: giá cổ phiếu chia cho lợi nhuận trên mỗi cổ phiếu, gọi là EPS. P/E 8 nghĩa là trả 8 đồng cho một đồng lợi nhuận hằng năm; P/E 20 là trả 20 đồng.",
+    "speech": "Trước hết, nhìn vào Pê trên E: giá cổ phiếu chia cho lợi nhuận trên mỗi cổ phiếu, gọi là E pê ét. Pê trên E tám nghĩa là trả tám đồng cho một đồng lợi nhuận hằng năm; Pê trên E hai mươi là trả hai mươi đồng.",
+    "speechParts": [
+      "Trước hết, nhìn vào Pê trên E: giá cổ phiếu chia cho lợi nhuận trên mỗi cổ phiếu, gọi là E pê ét.",
+      "Pê trên E tám nghĩa là trả tám đồng cho một đồng lợi nhuận hằng năm; Pê trên E hai mươi là trả hai mươi đồng."
+    ]
+  },
+  {
+    "id": "growth",
+    "text": "Nhưng P/E 8 chưa chắc rẻ hơn 20. Lợi nhuận sắp giảm hay tăng trưởng mạnh sẽ khiến cách đánh giá khác nhau.",
+    "speech": "Nhưng Pê trên E tám chưa chắc rẻ hơn hai mươi. Lợi nhuận sắp giảm hay tăng trưởng mạnh sẽ khiến cách đánh giá khác nhau.",
+    "speechParts": [
+      "Nhưng Pê trên E tám chưa chắc rẻ hơn hai mươi.",
+      "Lợi nhuận sắp giảm hay tăng trưởng mạnh sẽ khiến cách đánh giá khác nhau."
+    ]
+  },
+  {
+    "id": "compare",
+    "text": "Hãy so với trung bình ngành, lịch sử chính doanh nghiệp và triển vọng tăng trưởng lợi nhuận. So sánh đúng nhóm mới có ý nghĩa. P/E không nên áp dụng máy móc khi doanh nghiệp thua lỗ.",
+    "speech": "Hãy so với trung bình ngành, lịch sử chính doanh nghiệp và triển vọng tăng trưởng lợi nhuận. So sánh đúng nhóm mới có ý nghĩa. Pê trên E không nên áp dụng máy móc khi doanh nghiệp thua lỗ.",
+    "speechParts": [
+      "Hãy so với trung bình ngành, lịch sử chính doanh nghiệp và triển vọng tăng trưởng lợi nhuận.",
+      "So sánh đúng nhóm mới có ý nghĩa.",
+      "Pê trên E không nên áp dụng máy móc khi doanh nghiệp thua lỗ."
+    ]
+  },
+  {
+    "id": "quality",
+    "text": "Tiếp theo: ROE có tốt không, nợ vay có cao không, lợi nhuận có thành tiền thật không? P/E thấp nhưng nợ lớn, dòng tiền yếu có thể là bẫy giá trị.",
+    "speech": "Tiếp theo: Rờ o e có tốt không, nợ vay có cao không, lợi nhuận có thành tiền thật không? Pê trên E thấp nhưng nợ lớn, dòng tiền yếu có thể là bẫy giá trị.",
+    "speechParts": [
+      "Tiếp theo: Rờ o e có tốt không, nợ vay có cao không, lợi nhuận có thành tiền thật không?",
+      "Pê trên E thấp nhưng nợ lớn, dòng tiền yếu có thể là bẫy giá trị."
+    ]
+  },
+  {
+    "id": "safety",
+    "text": "Cuối cùng, so giá thị trường với giá trị hợp lý bạn ước tính. Giá thấp hơn đáng kể có thể hấp dẫn, nhưng luôn cần biên an toàn vì dự báo có thể sai.",
+    "speech": "Cuối cùng, so giá thị trường với giá trị hợp lý bạn ước tính. Giá thấp hơn đáng kể có thể hấp dẫn, nhưng luôn cần biên an toàn vì dự báo có thể sai.",
+    "speechParts": [
+      "Cuối cùng, so giá thị trường với giá trị hợp lý bạn ước tính.",
+      "Giá thấp hơn đáng kể có thể hấp dẫn, nhưng luôn cần biên an toàn vì dự báo có thể sai."
+    ]
+  },
+  {
+    "id": "closing",
+    "text": "Đừng chỉ hỏi cổ phiếu giá bao nhiêu. Hãy hỏi mình trả bao nhiêu cho chất lượng và lợi nhuận doanh nghiệp! Lưu video trước khi chọn cổ phiếu tiếp theo nhé!",
+    "speech": "Đừng chỉ hỏi cổ phiếu giá bao nhiêu. Hãy hỏi mình trả bao nhiêu cho chất lượng và lợi nhuận doanh nghiệp! Lưu video trước khi chọn cổ phiếu tiếp theo nhé!",
+    "speechParts": [
+      "Đừng chỉ hỏi cổ phiếu giá bao nhiêu.",
+      "Hãy hỏi mình trả bao nhiêu cho chất lượng và lợi nhuận doanh nghiệp!",
+      "Lưu video trước khi chọn cổ phiếu tiếp theo nhé!"
+    ]
+  }
+]
