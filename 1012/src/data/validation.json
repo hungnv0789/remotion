@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "sourceSha256": "85efb67e16ced2f4daa9d8eea6f83703ce17fc1d24baea237add8a2ff9d4bc8f",
+  "sourceAudioUnchanged": true,
+  "video": "out/1012.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1780,
+  "seconds": 59.333333333333336,
+  "sceneCount": 7,
+  "shotCount": 14,
+  "captionCues": 20,
+  "typecheck": "passed",
+  "testsPassed": 6,
+  "visualReview": "Inspected encoded MP4 frames at each shot and the final frame.",
+  "minimumVoiceCorrelation": 0.9979810592216862,
+  "maximumMusicRelativeToVoiceDb": -23.92529372505811,
+  "clippedSamples": 0,
+  "tailReview": "Closing sentence checked using an independent Whisper medium pass; end estimate agrees within 0.1 seconds."
+}

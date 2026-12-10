@@ -1,0 +1,2804 @@
+{
+  "durationInFrames": 1780,
+  "audioDurationSeconds": 58.303875,
+  "sourceSha256": "85efb67e16ced2f4daa9d8eea6f83703ce17fc1d24baea237add8a2ff9d4bc8f",
+  "musicVolume": 0.0452880386145699,
+  "scenes": [
+    {
+      "id": "outflow",
+      "section": "VỐN NGOẠI / ÁP LỰC RÚT VỐN",
+      "segmentIndices": [
+        0,
+        1
+      ],
+      "text": "Gần 5 tỷ USD vốn ngoại đã rút ròng khỏi Việt Nam tính đến tháng 11. Và điều đáng lo là áp lực này có thể chưa dừng lại khi Fed phát tín hiệu tiếp tục thắt chặt tiền tệ.",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "GẦN 5 TỶ USD\nVỐN NGOẠI RÚT RÒNG",
+          "value": "~5 TỶ USD",
+          "label": "VIỆT NAM • TÍNH ĐẾN THÁNG 11",
+          "detail": "Áp lực dòng vốn có thể chưa dừng lại.",
+          "graphic": "flow",
+          "nodes": [
+            "VỐN NGOẠI",
+            "DỊCH CHUYỂN",
+            "Việt Nam",
+            "Thị trường",
+            "Áp lực"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "danger",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "Và điều đáng lo",
+          "title": "ÁP LỰC\nCÓ THỂ CÒN TIẾP DIỄN",
+          "value": "CHƯA DỪNG LẠI?",
+          "label": "FED PHÁT TÍN HIỆU THẮT CHẶT",
+          "detail": "Lãi suất Mỹ là một biến số cần theo dõi.",
+          "graphic": "bank",
+          "nodes": [
+            "FED",
+            "CHÍNH SÁCH TIỀN TỆ"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "danger",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Gần",
+          "from": 6,
+          "to": 13
+        },
+        {
+          "text": "5",
+          "from": 13,
+          "to": 17
+        },
+        {
+          "text": "tỷ",
+          "from": 17,
+          "to": 23
+        },
+        {
+          "text": "USD",
+          "from": 23,
+          "to": 31
+        },
+        {
+          "text": "vốn",
+          "from": 31,
+          "to": 39
+        },
+        {
+          "text": "ngoại",
+          "from": 39,
+          "to": 46
+        },
+        {
+          "text": "đã",
+          "from": 46,
+          "to": 51
+        },
+        {
+          "text": "rút",
+          "from": 51,
+          "to": 57
+        },
+        {
+          "text": "ròng",
+          "from": 57,
+          "to": 63
+        },
+        {
+          "text": "khỏi",
+          "from": 63,
+          "to": 70
+        },
+        {
+          "text": "Việt",
+          "from": 70,
+          "to": 74
+        },
+        {
+          "text": "Nam",
+          "from": 74,
+          "to": 80
+        },
+        {
+          "text": "tính",
+          "from": 80,
+          "to": 89
+        },
+        {
+          "text": "đến",
+          "from": 89,
+          "to": 94
+        },
+        {
+          "text": "tháng",
+          "from": 94,
+          "to": 98
+        },
+        {
+          "text": "11.",
+          "from": 98,
+          "to": 106
+        },
+        {
+          "text": "Và",
+          "from": 126,
+          "to": 137
+        },
+        {
+          "text": "điều",
+          "from": 137,
+          "to": 142
+        },
+        {
+          "text": "đáng",
+          "from": 142,
+          "to": 148
+        },
+        {
+          "text": "lo",
+          "from": 148,
+          "to": 154
+        },
+        {
+          "text": "là",
+          "from": 154,
+          "to": 159
+        },
+        {
+          "text": "áp",
+          "from": 159,
+          "to": 163
+        },
+        {
+          "text": "lực",
+          "from": 163,
+          "to": 166
+        },
+        {
+          "text": "này",
+          "from": 166,
+          "to": 172
+        },
+        {
+          "text": "có",
+          "from": 172,
+          "to": 179
+        },
+        {
+          "text": "thể",
+          "from": 179,
+          "to": 182
+        },
+        {
+          "text": "chưa",
+          "from": 182,
+          "to": 189
+        },
+        {
+          "text": "dừng",
+          "from": 189,
+          "to": 196
+        },
+        {
+          "text": "lại",
+          "from": 196,
+          "to": 202
+        },
+        {
+          "text": "khi",
+          "from": 202,
+          "to": 209
+        },
+        {
+          "text": "Fed",
+          "from": 209,
+          "to": 214
+        },
+        {
+          "text": "phát",
+          "from": 214,
+          "to": 220
+        },
+        {
+          "text": "tín",
+          "from": 220,
+          "to": 226
+        },
+        {
+          "text": "hiệu",
+          "from": 226,
+          "to": 231
+        },
+        {
+          "text": "tiếp",
+          "from": 231,
+          "to": 239
+        },
+        {
+          "text": "tục",
+          "from": 239,
+          "to": 244
+        },
+        {
+          "text": "thắt",
+          "from": 244,
+          "to": 250
+        },
+        {
+          "text": "chặt",
+          "from": 250,
+          "to": 254
+        },
+        {
+          "text": "tiền",
+          "from": 254,
+          "to": 260
+        },
+        {
+          "text": "tệ.",
+          "from": 260,
+          "to": 265
+        }
+      ],
+      "speechTo": 265,
+      "from": 0,
+      "to": 282,
+      "starts": [
+        0,
+        126
+      ]
+    },
+    {
+      "id": "fed",
+      "section": "FED / TÍN HIỆU LÃI SUẤT",
+      "segmentIndices": [
+        2
+      ],
+      "text": "Fed vừa tăng lãi suất thêm 0,25 điểm phần trăm, đồng thời để ngỏ khả năng tiếp tục tăng trong năm 2027.",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "FED TĂNG THÊM\n0,25 ĐIỂM PHẦN TRĂM",
+          "value": "+0,25 ĐIỂM %",
+          "label": "MỨC TĂNG LÃI SUẤT",
+          "detail": "Phân biệt điểm phần trăm với phần trăm.",
+          "graphic": "bank",
+          "nodes": [
+            "FED",
+            "LÃI SUẤT MỸ"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "đồng thời",
+          "title": "ĐỂ NGỎ KHẢ NĂNG\nTIẾP TỤC TĂNG",
+          "value": "2027",
+          "label": "KHẢ NĂNG TIẾP TỤC TĂNG LÃI SUẤT",
+          "detail": "Một kịch bản cần quan sát, chưa phải điều chắc chắn.",
+          "graphic": "comparison",
+          "nodes": [
+            "LÃI SUẤT",
+            "THỜI ĐIỂM"
+          ],
+          "metrics": [
+            "CÓ THỂ TĂNG",
+            "2027"
+          ],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Fed",
+          "from": 298,
+          "to": 308
+        },
+        {
+          "text": "vừa",
+          "from": 308,
+          "to": 315
+        },
+        {
+          "text": "tăng",
+          "from": 315,
+          "to": 320
+        },
+        {
+          "text": "lãi",
+          "from": 320,
+          "to": 326
+        },
+        {
+          "text": "suất",
+          "from": 326,
+          "to": 331
+        },
+        {
+          "text": "thêm",
+          "from": 331,
+          "to": 338
+        },
+        {
+          "text": "0,25",
+          "from": 338,
+          "to": 365
+        },
+        {
+          "text": "điểm",
+          "from": 365,
+          "to": 371
+        },
+        {
+          "text": "phần",
+          "from": 371,
+          "to": 377
+        },
+        {
+          "text": "trăm,",
+          "from": 377,
+          "to": 383
+        },
+        {
+          "text": "đồng",
+          "from": 394,
+          "to": 403
+        },
+        {
+          "text": "thời",
+          "from": 403,
+          "to": 408
+        },
+        {
+          "text": "để",
+          "from": 408,
+          "to": 415
+        },
+        {
+          "text": "ngỏ",
+          "from": 415,
+          "to": 419
+        },
+        {
+          "text": "khả",
+          "from": 419,
+          "to": 427
+        },
+        {
+          "text": "năng",
+          "from": 427,
+          "to": 430
+        },
+        {
+          "text": "tiếp",
+          "from": 430,
+          "to": 436
+        },
+        {
+          "text": "tục",
+          "from": 436,
+          "to": 441
+        },
+        {
+          "text": "tăng",
+          "from": 441,
+          "to": 448
+        },
+        {
+          "text": "trong",
+          "from": 448,
+          "to": 452
+        },
+        {
+          "text": "năm",
+          "from": 452,
+          "to": 457
+        },
+        {
+          "text": "2027.",
+          "from": 457,
+          "to": 485
+        }
+      ],
+      "speechTo": 485,
+      "from": 282,
+      "to": 495,
+      "starts": [
+        0,
+        112
+      ]
+    },
+    {
+      "id": "dollar",
+      "section": "CƠ CHẾ / DÒNG VỐN DỊCH CHUYỂN",
+      "segmentIndices": [
+        3,
+        4
+      ],
+      "text": "Khi lãi suất Mỹ duy trì ở mức cao, trái phiếu và tài sản bằng USD trở nên hấp dẫn hơn, khiến dòng vốn có thể dịch chuyển khỏi các thị trường mới nổi.",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "LÃI SUẤT MỸ CAO\nTÀI SẢN USD HẤP DẪN?",
+          "value": "TÀI SẢN USD",
+          "label": "TRÁI PHIẾU VÀ TÀI SẢN BẰNG USD",
+          "detail": "Dòng vốn có thể ưu tiên những tài sản này hơn.",
+          "graphic": "comparison",
+          "nodes": [
+            "TRÁI PHIẾU",
+            "TÀI SẢN USD"
+          ],
+          "metrics": [
+            "LỢI SUẤT",
+            "SỨC HÚT"
+          ],
+          "values": [],
+          "tone": "teal",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "khiến dòng vốn",
+          "title": "VỐN CÓ THỂ RỜI\nTHỊ TRƯỜNG MỚI NỔI",
+          "value": "DỊCH CHUYỂN",
+          "label": "DÒNG VỐN PHẢN ỨNG VỚI LÃI SUẤT",
+          "detail": "Sơ đồ giải thích xu hướng, không phải dòng tiền cụ thể.",
+          "graphic": "flow",
+          "nodes": [
+            "THỊ TRƯỜNG",
+            "TÀI SẢN USD",
+            "Lãi suất",
+            "Lợi suất",
+            "Dòng vốn"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Khi",
+          "from": 505,
+          "to": 516
+        },
+        {
+          "text": "lãi",
+          "from": 516,
+          "to": 521
+        },
+        {
+          "text": "suất",
+          "from": 521,
+          "to": 526
+        },
+        {
+          "text": "Mỹ",
+          "from": 526,
+          "to": 530
+        },
+        {
+          "text": "duy",
+          "from": 530,
+          "to": 535
+        },
+        {
+          "text": "trì",
+          "from": 535,
+          "to": 541
+        },
+        {
+          "text": "ở",
+          "from": 541,
+          "to": 544
+        },
+        {
+          "text": "mức",
+          "from": 544,
+          "to": 549
+        },
+        {
+          "text": "cao,",
+          "from": 549,
+          "to": 557
+        },
+        {
+          "text": "trái",
+          "from": 569,
+          "to": 575
+        },
+        {
+          "text": "phiếu",
+          "from": 575,
+          "to": 582
+        },
+        {
+          "text": "và",
+          "from": 582,
+          "to": 586
+        },
+        {
+          "text": "tài",
+          "from": 586,
+          "to": 592
+        },
+        {
+          "text": "sản",
+          "from": 592,
+          "to": 599
+        },
+        {
+          "text": "bằng",
+          "from": 599,
+          "to": 605
+        },
+        {
+          "text": "USD",
+          "from": 605,
+          "to": 614
+        },
+        {
+          "text": "trở",
+          "from": 614,
+          "to": 623
+        },
+        {
+          "text": "nên",
+          "from": 623,
+          "to": 626
+        },
+        {
+          "text": "hấp",
+          "from": 626,
+          "to": 632
+        },
+        {
+          "text": "dẫn",
+          "from": 632,
+          "to": 637
+        },
+        {
+          "text": "hơn,",
+          "from": 637,
+          "to": 644
+        },
+        {
+          "text": "khiến",
+          "from": 659,
+          "to": 664
+        },
+        {
+          "text": "dòng",
+          "from": 664,
+          "to": 668
+        },
+        {
+          "text": "vốn",
+          "from": 668,
+          "to": 674
+        },
+        {
+          "text": "có",
+          "from": 674,
+          "to": 679
+        },
+        {
+          "text": "thể",
+          "from": 679,
+          "to": 683
+        },
+        {
+          "text": "dịch",
+          "from": 683,
+          "to": 689
+        },
+        {
+          "text": "chuyển",
+          "from": 689,
+          "to": 695
+        },
+        {
+          "text": "khỏi",
+          "from": 695,
+          "to": 702
+        },
+        {
+          "text": "các",
+          "from": 702,
+          "to": 707
+        },
+        {
+          "text": "thị",
+          "from": 707,
+          "to": 711
+        },
+        {
+          "text": "trường",
+          "from": 711,
+          "to": 716
+        },
+        {
+          "text": "mới",
+          "from": 716,
+          "to": 721
+        },
+        {
+          "text": "nổi.",
+          "from": 721,
+          "to": 727
+        }
+      ],
+      "speechTo": 727,
+      "from": 495,
+      "to": 736,
+      "starts": [
+        0,
+        164
+      ]
+    },
+    {
+      "id": "asia",
+      "section": "CHÂU Á / XU HƯỚNG RÚT VỐN",
+      "segmentIndices": [
+        5
+      ],
+      "text": "Tại châu Á, xu hướng rút vốn đã xuất hiện ở nhiều thị trường như Hàn Quốc, Đài Loan và Ấn Độ.",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "KHÔNG CHỈ\nTHỊ TRƯỜNG VIỆT NAM",
+          "value": "CHÂU Á",
+          "label": "XU HƯỚNG XUẤT HIỆN Ở NHIỀU THỊ TRƯỜNG",
+          "detail": "Hàn Quốc, Đài Loan và Ấn Độ.",
+          "graphic": "globe",
+          "nodes": [
+            "Hàn Quốc",
+            "Đài Loan",
+            "Ấn Độ",
+            "Việt Nam"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "Hàn Quốc",
+          "title": "BA THỊ TRƯỜNG\nĐÁNG CHÚ Ý",
+          "value": "ÁP LỰC KHU VỰC",
+          "label": "HÀN QUỐC • ĐÀI LOAN • ẤN ĐỘ",
+          "detail": "Dòng vốn quốc tế có thể tác động trên diện rộng.",
+          "graphic": "cards",
+          "nodes": [
+            "Hàn Quốc",
+            "Đài Loan",
+            "Ấn Độ"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Tại",
+          "from": 746,
+          "to": 755
+        },
+        {
+          "text": "châu",
+          "from": 755,
+          "to": 760
+        },
+        {
+          "text": "Á,",
+          "from": 760,
+          "to": 764
+        },
+        {
+          "text": "xu",
+          "from": 779,
+          "to": 782
+        },
+        {
+          "text": "hướng",
+          "from": 782,
+          "to": 788
+        },
+        {
+          "text": "rút",
+          "from": 788,
+          "to": 792
+        },
+        {
+          "text": "vốn",
+          "from": 792,
+          "to": 800
+        },
+        {
+          "text": "đã",
+          "from": 800,
+          "to": 803
+        },
+        {
+          "text": "xuất",
+          "from": 803,
+          "to": 809
+        },
+        {
+          "text": "hiện",
+          "from": 809,
+          "to": 813
+        },
+        {
+          "text": "ở",
+          "from": 813,
+          "to": 819
+        },
+        {
+          "text": "nhiều",
+          "from": 819,
+          "to": 825
+        },
+        {
+          "text": "thị",
+          "from": 825,
+          "to": 830
+        },
+        {
+          "text": "trường",
+          "from": 830,
+          "to": 837
+        },
+        {
+          "text": "như",
+          "from": 837,
+          "to": 844
+        },
+        {
+          "text": "Hàn",
+          "from": 844,
+          "to": 849
+        },
+        {
+          "text": "Quốc,",
+          "from": 849,
+          "to": 854
+        },
+        {
+          "text": "Đài",
+          "from": 869,
+          "to": 874
+        },
+        {
+          "text": "Loan",
+          "from": 874,
+          "to": 879
+        },
+        {
+          "text": "và",
+          "from": 879,
+          "to": 883
+        },
+        {
+          "text": "Ấn",
+          "from": 883,
+          "to": 887
+        },
+        {
+          "text": "Độ.",
+          "from": 887,
+          "to": 891
+        }
+      ],
+      "speechTo": 891,
+      "from": 736,
+      "to": 900,
+      "starts": [
+        0,
+        108
+      ]
+    },
+    {
+      "id": "vietnam",
+      "section": "VIỆT NAM / BA KÊNH TÁC ĐỘNG",
+      "segmentIndices": [
+        6,
+        7
+      ],
+      "text": "Với Việt Nam, áp lực không chỉ nằm ở thị trường chứng khoán mà còn có thể lan sang tỷ giá và chi phí huy động vốn quốc tế.",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "ÁP LỰC KHÔNG CHỈ\nỞ CHỨNG KHOÁN",
+          "value": "VIỆT NAM",
+          "label": "CÁC KÊNH TÁC ĐỘNG CẦN THEO DÕI",
+          "detail": "Từ thị trường cổ phiếu đến tỷ giá và nguồn vốn.",
+          "graphic": "cards",
+          "nodes": [
+            "Thị trường chứng khoán",
+            "Tỷ giá",
+            "Chi phí vốn quốc tế"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "mà còn",
+          "title": "TỶ GIÁ VÀ CHI PHÍ\nHUY ĐỘNG VỐN QUỐC TẾ",
+          "value": "TỶ GIÁ • VỐN",
+          "label": "ÁP LỰC CÓ THỂ LAN SANG",
+          "detail": "Chi phí tiếp cận vốn quốc tế là một điểm cần chú ý.",
+          "graphic": "flow",
+          "nodes": [
+            "DÒNG VỐN",
+            "VIỆT NAM",
+            "Chứng khoán",
+            "Tỷ giá",
+            "Chi phí vốn"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "danger",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Với",
+          "from": 908,
+          "to": 920
+        },
+        {
+          "text": "Việt",
+          "from": 920,
+          "to": 925
+        },
+        {
+          "text": "Nam,",
+          "from": 925,
+          "to": 932
+        },
+        {
+          "text": "áp",
+          "from": 943,
+          "to": 950
+        },
+        {
+          "text": "lực",
+          "from": 950,
+          "to": 954
+        },
+        {
+          "text": "không",
+          "from": 954,
+          "to": 962
+        },
+        {
+          "text": "chỉ",
+          "from": 962,
+          "to": 967
+        },
+        {
+          "text": "nằm",
+          "from": 967,
+          "to": 973
+        },
+        {
+          "text": "ở",
+          "from": 973,
+          "to": 977
+        },
+        {
+          "text": "thị",
+          "from": 977,
+          "to": 982
+        },
+        {
+          "text": "trường",
+          "from": 982,
+          "to": 988
+        },
+        {
+          "text": "chứng",
+          "from": 988,
+          "to": 992
+        },
+        {
+          "text": "khoán",
+          "from": 992,
+          "to": 1001
+        },
+        {
+          "text": "mà",
+          "from": 1001,
+          "to": 1019
+        },
+        {
+          "text": "còn",
+          "from": 1019,
+          "to": 1025
+        },
+        {
+          "text": "có",
+          "from": 1025,
+          "to": 1029
+        },
+        {
+          "text": "thể",
+          "from": 1029,
+          "to": 1033
+        },
+        {
+          "text": "lan",
+          "from": 1033,
+          "to": 1040
+        },
+        {
+          "text": "sang",
+          "from": 1040,
+          "to": 1046
+        },
+        {
+          "text": "tỷ",
+          "from": 1046,
+          "to": 1053
+        },
+        {
+          "text": "giá",
+          "from": 1053,
+          "to": 1060
+        },
+        {
+          "text": "và",
+          "from": 1060,
+          "to": 1065
+        },
+        {
+          "text": "chi",
+          "from": 1065,
+          "to": 1071
+        },
+        {
+          "text": "phí",
+          "from": 1071,
+          "to": 1077
+        },
+        {
+          "text": "huy",
+          "from": 1077,
+          "to": 1082
+        },
+        {
+          "text": "động",
+          "from": 1082,
+          "to": 1086
+        },
+        {
+          "text": "vốn",
+          "from": 1086,
+          "to": 1094
+        },
+        {
+          "text": "quốc",
+          "from": 1094,
+          "to": 1099
+        },
+        {
+          "text": "tế.",
+          "from": 1099,
+          "to": 1105
+        }
+      ],
+      "speechTo": 1105,
+      "from": 900,
+      "to": 1113,
+      "starts": [
+        0,
+        101
+      ]
+    },
+    {
+      "id": "balance",
+      "section": "GÓC NHÌN / KHÔNG CHỈ CÓ LÃI SUẤT",
+      "segmentIndices": [
+        8,
+        9,
+        10
+      ],
+      "text": "Tuy nhiên, không phải mọi dòng vốn đều rút đi chỉ vì Fed tăng lãi suất. Các chuyên gia cũng cho rằng Fed sẽ phải cân nhắc giữa kiểm soát lạm phát và nguy cơ làm suy yếu tăng trưởng kinh tế Mỹ.",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "KHÔNG PHẢI MỌI\nDÒNG VỐN ĐỀU RÚT ĐI",
+          "value": "KHÔNG TUYỆT ĐỐI",
+          "label": "FED TĂNG LÃI SUẤT KHÔNG PHẢI YẾU TỐ DUY NHẤT",
+          "detail": "Cần nhìn cả bối cảnh và những yếu tố khác.",
+          "graphic": "comparison",
+          "nodes": [
+            "LÃI SUẤT",
+            "DÒNG VỐN"
+          ],
+          "metrics": [
+            "MỘT YẾU TỐ",
+            "NHIỀU BIẾN SỐ"
+          ],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "Các chuyên gia",
+          "title": "FED PHẢI CÂN NHẮC\nHAI PHÍA CỦA BÀI TOÁN",
+          "value": "LẠM PHÁT ↔ TĂNG TRƯỞNG",
+          "label": "KIỂM SOÁT GIÁ VÀ RỦI RO KINH TẾ",
+          "detail": "Thắt chặt có thể làm suy yếu tăng trưởng kinh tế Mỹ.",
+          "graphic": "comparison",
+          "nodes": [
+            "LẠM PHÁT",
+            "TĂNG TRƯỞNG"
+          ],
+          "metrics": [
+            "KIỂM SOÁT",
+            "RỦI RO GIẢM"
+          ],
+          "values": [],
+          "tone": "teal",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Tuy",
+          "from": 1121,
+          "to": 1133
+        },
+        {
+          "text": "nhiên,",
+          "from": 1133,
+          "to": 1139
+        },
+        {
+          "text": "không",
+          "from": 1148,
+          "to": 1157
+        },
+        {
+          "text": "phải",
+          "from": 1157,
+          "to": 1163
+        },
+        {
+          "text": "mọi",
+          "from": 1163,
+          "to": 1169
+        },
+        {
+          "text": "dòng",
+          "from": 1169,
+          "to": 1172
+        },
+        {
+          "text": "vốn",
+          "from": 1172,
+          "to": 1180
+        },
+        {
+          "text": "đều",
+          "from": 1180,
+          "to": 1186
+        },
+        {
+          "text": "rút",
+          "from": 1186,
+          "to": 1191
+        },
+        {
+          "text": "đi",
+          "from": 1191,
+          "to": 1196
+        },
+        {
+          "text": "chỉ",
+          "from": 1196,
+          "to": 1201
+        },
+        {
+          "text": "vì",
+          "from": 1201,
+          "to": 1204
+        },
+        {
+          "text": "Fed",
+          "from": 1204,
+          "to": 1208
+        },
+        {
+          "text": "tăng",
+          "from": 1208,
+          "to": 1214
+        },
+        {
+          "text": "lãi",
+          "from": 1214,
+          "to": 1219
+        },
+        {
+          "text": "suất.",
+          "from": 1219,
+          "to": 1225
+        },
+        {
+          "text": "Các",
+          "from": 1225,
+          "to": 1248
+        },
+        {
+          "text": "chuyên",
+          "from": 1248,
+          "to": 1253
+        },
+        {
+          "text": "gia",
+          "from": 1253,
+          "to": 1258
+        },
+        {
+          "text": "cũng",
+          "from": 1258,
+          "to": 1264
+        },
+        {
+          "text": "cho",
+          "from": 1264,
+          "to": 1267
+        },
+        {
+          "text": "rằng",
+          "from": 1267,
+          "to": 1273
+        },
+        {
+          "text": "Fed",
+          "from": 1273,
+          "to": 1283
+        },
+        {
+          "text": "sẽ",
+          "from": 1283,
+          "to": 1287
+        },
+        {
+          "text": "phải",
+          "from": 1287,
+          "to": 1292
+        },
+        {
+          "text": "cân",
+          "from": 1292,
+          "to": 1298
+        },
+        {
+          "text": "nhắc",
+          "from": 1298,
+          "to": 1303
+        },
+        {
+          "text": "giữa",
+          "from": 1303,
+          "to": 1310
+        },
+        {
+          "text": "kiểm",
+          "from": 1310,
+          "to": 1316
+        },
+        {
+          "text": "soát",
+          "from": 1316,
+          "to": 1322
+        },
+        {
+          "text": "lạm",
+          "from": 1322,
+          "to": 1328
+        },
+        {
+          "text": "phát",
+          "from": 1328,
+          "to": 1334
+        },
+        {
+          "text": "và",
+          "from": 1334,
+          "to": 1340
+        },
+        {
+          "text": "nguy",
+          "from": 1340,
+          "to": 1346
+        },
+        {
+          "text": "cơ",
+          "from": 1346,
+          "to": 1353
+        },
+        {
+          "text": "làm",
+          "from": 1353,
+          "to": 1360
+        },
+        {
+          "text": "suy",
+          "from": 1360,
+          "to": 1367
+        },
+        {
+          "text": "yếu",
+          "from": 1367,
+          "to": 1371
+        },
+        {
+          "text": "tăng",
+          "from": 1371,
+          "to": 1377
+        },
+        {
+          "text": "trưởng",
+          "from": 1377,
+          "to": 1383
+        },
+        {
+          "text": "kinh",
+          "from": 1383,
+          "to": 1389
+        },
+        {
+          "text": "tế",
+          "from": 1389,
+          "to": 1392
+        },
+        {
+          "text": "Mỹ.",
+          "from": 1392,
+          "to": 1398
+        }
+      ],
+      "speechTo": 1398,
+      "from": 1113,
+      "to": 1408,
+      "starts": [
+        0,
+        112
+      ]
+    },
+    {
+      "id": "closing",
+      "section": "BÀI TOÁN / CÂN BẰNG CHÍNH SÁCH",
+      "segmentIndices": [
+        11,
+        12
+      ],
+      "text": "Bài toán đặt ra là nếu mặt bằng lãi suất toàn cầu tiếp tục neo cao, Việt Nam sẽ phải làm gì để giữ ổn định tỷ giá mà vẫn duy trì dư địa hỗ trợ tăng trưởng?",
+      "shots": [
+        {
+          "anchor": "",
+          "title": "NẾU LÃI SUẤT TOÀN CẦU\nTIẾP TỤC NEO CAO?",
+          "value": "NEO CAO?",
+          "label": "KỊCH BẢN CẦN ĐƯỢC TÍNH ĐẾN",
+          "detail": "Việt Nam cần cân bằng ổn định với tăng trưởng.",
+          "graphic": "globe",
+          "nodes": [
+            "Lãi suất",
+            "Dòng vốn",
+            "Tỷ giá",
+            "Tăng trưởng"
+          ],
+          "metrics": [],
+          "values": [],
+          "tone": "accent",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        },
+        {
+          "anchor": "Việt Nam sẽ",
+          "title": "ỔN ĐỊNH TỶ GIÁ\nHỖ TRỢ TĂNG TRƯỞNG?",
+          "value": "CÂN BẰNG THẾ NÀO?",
+          "label": "BÀI TOÁN ĐẶT RA CHO VIỆT NAM",
+          "detail": "Giữ ổn định tỷ giá và duy trì dư địa hỗ trợ tăng trưởng.",
+          "graphic": "comparison",
+          "nodes": [
+            "TỶ GIÁ",
+            "TĂNG TRƯỞNG"
+          ],
+          "metrics": [
+            "ỔN ĐỊNH",
+            "HỖ TRỢ"
+          ],
+          "values": [],
+          "tone": "teal",
+          "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+        }
+      ],
+      "words": [
+        {
+          "text": "Bài",
+          "from": 1417,
+          "to": 1429
+        },
+        {
+          "text": "toán",
+          "from": 1429,
+          "to": 1433
+        },
+        {
+          "text": "đặt",
+          "from": 1433,
+          "to": 1438
+        },
+        {
+          "text": "ra",
+          "from": 1438,
+          "to": 1443
+        },
+        {
+          "text": "là",
+          "from": 1443,
+          "to": 1448
+        },
+        {
+          "text": "nếu",
+          "from": 1448,
+          "to": 1453
+        },
+        {
+          "text": "mặt",
+          "from": 1453,
+          "to": 1458
+        },
+        {
+          "text": "bằng",
+          "from": 1458,
+          "to": 1464
+        },
+        {
+          "text": "lãi",
+          "from": 1464,
+          "to": 1469
+        },
+        {
+          "text": "suất",
+          "from": 1469,
+          "to": 1475
+        },
+        {
+          "text": "toàn",
+          "from": 1475,
+          "to": 1481
+        },
+        {
+          "text": "cầu",
+          "from": 1481,
+          "to": 1487
+        },
+        {
+          "text": "tiếp",
+          "from": 1487,
+          "to": 1493
+        },
+        {
+          "text": "tục",
+          "from": 1493,
+          "to": 1499
+        },
+        {
+          "text": "neo",
+          "from": 1499,
+          "to": 1503
+        },
+        {
+          "text": "cao,",
+          "from": 1503,
+          "to": 1513
+        },
+        {
+          "text": "Việt",
+          "from": 1513,
+          "to": 1530
+        },
+        {
+          "text": "Nam",
+          "from": 1530,
+          "to": 1537
+        },
+        {
+          "text": "sẽ",
+          "from": 1537,
+          "to": 1541
+        },
+        {
+          "text": "phải",
+          "from": 1541,
+          "to": 1546
+        },
+        {
+          "text": "làm",
+          "from": 1546,
+          "to": 1550
+        },
+        {
+          "text": "gì",
+          "from": 1550,
+          "to": 1555
+        },
+        {
+          "text": "để",
+          "from": 1555,
+          "to": 1559
+        },
+        {
+          "text": "giữ",
+          "from": 1559,
+          "to": 1565
+        },
+        {
+          "text": "ổn",
+          "from": 1565,
+          "to": 1571
+        },
+        {
+          "text": "định",
+          "from": 1571,
+          "to": 1575
+        },
+        {
+          "text": "tỷ",
+          "from": 1575,
+          "to": 1581
+        },
+        {
+          "text": "giá",
+          "from": 1581,
+          "to": 1588
+        },
+        {
+          "text": "mà",
+          "from": 1588,
+          "to": 1594
+        },
+        {
+          "text": "vẫn",
+          "from": 1594,
+          "to": 1600
+        },
+        {
+          "text": "duy",
+          "from": 1600,
+          "to": 1604
+        },
+        {
+          "text": "trì",
+          "from": 1604,
+          "to": 1611
+        },
+        {
+          "text": "dư",
+          "from": 1611,
+          "to": 1616
+        },
+        {
+          "text": "địa",
+          "from": 1616,
+          "to": 1621
+        },
+        {
+          "text": "hỗ",
+          "from": 1621,
+          "to": 1629
+        },
+        {
+          "text": "trợ",
+          "from": 1629,
+          "to": 1634
+        },
+        {
+          "text": "tăng",
+          "from": 1634,
+          "to": 1639
+        },
+        {
+          "text": "trưởng?",
+          "from": 1639,
+          "to": 1645
+        }
+      ],
+      "speechTo": 1645,
+      "from": 1408,
+      "to": 1780,
+      "starts": [
+        0,
+        105
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "from": 6,
+      "to": 70,
+      "words": [
+        {
+          "text": "Gần",
+          "from": 6,
+          "to": 13
+        },
+        {
+          "text": "5",
+          "from": 13,
+          "to": 17
+        },
+        {
+          "text": "tỷ",
+          "from": 17,
+          "to": 23
+        },
+        {
+          "text": "USD",
+          "from": 23,
+          "to": 31
+        },
+        {
+          "text": "vốn",
+          "from": 31,
+          "to": 39
+        },
+        {
+          "text": "ngoại",
+          "from": 39,
+          "to": 46
+        },
+        {
+          "text": "đã",
+          "from": 46,
+          "to": 51
+        },
+        {
+          "text": "rút",
+          "from": 51,
+          "to": 57
+        },
+        {
+          "text": "ròng",
+          "from": 57,
+          "to": 63
+        },
+        {
+          "text": "khỏi",
+          "from": 63,
+          "to": 70
+        }
+      ]
+    },
+    {
+      "from": 70,
+      "to": 126,
+      "words": [
+        {
+          "text": "Việt",
+          "from": 70,
+          "to": 74
+        },
+        {
+          "text": "Nam",
+          "from": 74,
+          "to": 80
+        },
+        {
+          "text": "tính",
+          "from": 80,
+          "to": 89
+        },
+        {
+          "text": "đến",
+          "from": 89,
+          "to": 94
+        },
+        {
+          "text": "tháng",
+          "from": 94,
+          "to": 98
+        },
+        {
+          "text": "11.",
+          "from": 98,
+          "to": 106
+        }
+      ]
+    },
+    {
+      "from": 126,
+      "to": 220,
+      "words": [
+        {
+          "text": "Và",
+          "from": 126,
+          "to": 137
+        },
+        {
+          "text": "điều",
+          "from": 137,
+          "to": 142
+        },
+        {
+          "text": "đáng",
+          "from": 142,
+          "to": 148
+        },
+        {
+          "text": "lo",
+          "from": 148,
+          "to": 154
+        },
+        {
+          "text": "là",
+          "from": 154,
+          "to": 159
+        },
+        {
+          "text": "áp",
+          "from": 159,
+          "to": 163
+        },
+        {
+          "text": "lực",
+          "from": 163,
+          "to": 166
+        },
+        {
+          "text": "này",
+          "from": 166,
+          "to": 172
+        },
+        {
+          "text": "có",
+          "from": 172,
+          "to": 179
+        },
+        {
+          "text": "thể",
+          "from": 179,
+          "to": 182
+        },
+        {
+          "text": "chưa",
+          "from": 182,
+          "to": 189
+        },
+        {
+          "text": "dừng",
+          "from": 189,
+          "to": 196
+        },
+        {
+          "text": "lại",
+          "from": 196,
+          "to": 202
+        },
+        {
+          "text": "khi",
+          "from": 202,
+          "to": 209
+        },
+        {
+          "text": "Fed",
+          "from": 209,
+          "to": 214
+        },
+        {
+          "text": "phát",
+          "from": 214,
+          "to": 220
+        }
+      ]
+    },
+    {
+      "from": 220,
+      "to": 271,
+      "words": [
+        {
+          "text": "tín",
+          "from": 220,
+          "to": 226
+        },
+        {
+          "text": "hiệu",
+          "from": 226,
+          "to": 231
+        },
+        {
+          "text": "tiếp",
+          "from": 231,
+          "to": 239
+        },
+        {
+          "text": "tục",
+          "from": 239,
+          "to": 244
+        },
+        {
+          "text": "thắt",
+          "from": 244,
+          "to": 250
+        },
+        {
+          "text": "chặt",
+          "from": 250,
+          "to": 254
+        },
+        {
+          "text": "tiền",
+          "from": 254,
+          "to": 260
+        },
+        {
+          "text": "tệ.",
+          "from": 260,
+          "to": 265
+        }
+      ]
+    },
+    {
+      "from": 298,
+      "to": 419,
+      "words": [
+        {
+          "text": "Fed",
+          "from": 298,
+          "to": 308
+        },
+        {
+          "text": "vừa",
+          "from": 308,
+          "to": 315
+        },
+        {
+          "text": "tăng",
+          "from": 315,
+          "to": 320
+        },
+        {
+          "text": "lãi",
+          "from": 320,
+          "to": 326
+        },
+        {
+          "text": "suất",
+          "from": 326,
+          "to": 331
+        },
+        {
+          "text": "thêm",
+          "from": 331,
+          "to": 338
+        },
+        {
+          "text": "0,25",
+          "from": 338,
+          "to": 365
+        },
+        {
+          "text": "điểm",
+          "from": 365,
+          "to": 371
+        },
+        {
+          "text": "phần",
+          "from": 371,
+          "to": 377
+        },
+        {
+          "text": "trăm,",
+          "from": 377,
+          "to": 383
+        },
+        {
+          "text": "đồng",
+          "from": 394,
+          "to": 403
+        },
+        {
+          "text": "thời",
+          "from": 403,
+          "to": 408
+        },
+        {
+          "text": "để",
+          "from": 408,
+          "to": 415
+        },
+        {
+          "text": "ngỏ",
+          "from": 415,
+          "to": 419
+        }
+      ]
+    },
+    {
+      "from": 419,
+      "to": 491,
+      "words": [
+        {
+          "text": "khả",
+          "from": 419,
+          "to": 427
+        },
+        {
+          "text": "năng",
+          "from": 427,
+          "to": 430
+        },
+        {
+          "text": "tiếp",
+          "from": 430,
+          "to": 436
+        },
+        {
+          "text": "tục",
+          "from": 436,
+          "to": 441
+        },
+        {
+          "text": "tăng",
+          "from": 441,
+          "to": 448
+        },
+        {
+          "text": "trong",
+          "from": 448,
+          "to": 452
+        },
+        {
+          "text": "năm",
+          "from": 452,
+          "to": 457
+        },
+        {
+          "text": "2027.",
+          "from": 457,
+          "to": 485
+        }
+      ]
+    },
+    {
+      "from": 505,
+      "to": 614,
+      "words": [
+        {
+          "text": "Khi",
+          "from": 505,
+          "to": 516
+        },
+        {
+          "text": "lãi",
+          "from": 516,
+          "to": 521
+        },
+        {
+          "text": "suất",
+          "from": 521,
+          "to": 526
+        },
+        {
+          "text": "Mỹ",
+          "from": 526,
+          "to": 530
+        },
+        {
+          "text": "duy",
+          "from": 530,
+          "to": 535
+        },
+        {
+          "text": "trì",
+          "from": 535,
+          "to": 541
+        },
+        {
+          "text": "ở",
+          "from": 541,
+          "to": 544
+        },
+        {
+          "text": "mức",
+          "from": 544,
+          "to": 549
+        },
+        {
+          "text": "cao,",
+          "from": 549,
+          "to": 557
+        },
+        {
+          "text": "trái",
+          "from": 569,
+          "to": 575
+        },
+        {
+          "text": "phiếu",
+          "from": 575,
+          "to": 582
+        },
+        {
+          "text": "và",
+          "from": 582,
+          "to": 586
+        },
+        {
+          "text": "tài",
+          "from": 586,
+          "to": 592
+        },
+        {
+          "text": "sản",
+          "from": 592,
+          "to": 599
+        },
+        {
+          "text": "bằng",
+          "from": 599,
+          "to": 605
+        },
+        {
+          "text": "USD",
+          "from": 605,
+          "to": 614
+        }
+      ]
+    },
+    {
+      "from": 614,
+      "to": 695,
+      "words": [
+        {
+          "text": "trở",
+          "from": 614,
+          "to": 623
+        },
+        {
+          "text": "nên",
+          "from": 623,
+          "to": 626
+        },
+        {
+          "text": "hấp",
+          "from": 626,
+          "to": 632
+        },
+        {
+          "text": "dẫn",
+          "from": 632,
+          "to": 637
+        },
+        {
+          "text": "hơn,",
+          "from": 637,
+          "to": 644
+        },
+        {
+          "text": "khiến",
+          "from": 659,
+          "to": 664
+        },
+        {
+          "text": "dòng",
+          "from": 664,
+          "to": 668
+        },
+        {
+          "text": "vốn",
+          "from": 668,
+          "to": 674
+        },
+        {
+          "text": "có",
+          "from": 674,
+          "to": 679
+        },
+        {
+          "text": "thể",
+          "from": 679,
+          "to": 683
+        },
+        {
+          "text": "dịch",
+          "from": 683,
+          "to": 689
+        },
+        {
+          "text": "chuyển",
+          "from": 689,
+          "to": 695
+        }
+      ]
+    },
+    {
+      "from": 695,
+      "to": 733,
+      "words": [
+        {
+          "text": "khỏi",
+          "from": 695,
+          "to": 702
+        },
+        {
+          "text": "các",
+          "from": 702,
+          "to": 707
+        },
+        {
+          "text": "thị",
+          "from": 707,
+          "to": 711
+        },
+        {
+          "text": "trường",
+          "from": 711,
+          "to": 716
+        },
+        {
+          "text": "mới",
+          "from": 716,
+          "to": 721
+        },
+        {
+          "text": "nổi.",
+          "from": 721,
+          "to": 727
+        }
+      ]
+    },
+    {
+      "from": 746,
+      "to": 844,
+      "words": [
+        {
+          "text": "Tại",
+          "from": 746,
+          "to": 755
+        },
+        {
+          "text": "châu",
+          "from": 755,
+          "to": 760
+        },
+        {
+          "text": "Á,",
+          "from": 760,
+          "to": 764
+        },
+        {
+          "text": "xu",
+          "from": 779,
+          "to": 782
+        },
+        {
+          "text": "hướng",
+          "from": 782,
+          "to": 788
+        },
+        {
+          "text": "rút",
+          "from": 788,
+          "to": 792
+        },
+        {
+          "text": "vốn",
+          "from": 792,
+          "to": 800
+        },
+        {
+          "text": "đã",
+          "from": 800,
+          "to": 803
+        },
+        {
+          "text": "xuất",
+          "from": 803,
+          "to": 809
+        },
+        {
+          "text": "hiện",
+          "from": 809,
+          "to": 813
+        },
+        {
+          "text": "ở",
+          "from": 813,
+          "to": 819
+        },
+        {
+          "text": "nhiều",
+          "from": 819,
+          "to": 825
+        },
+        {
+          "text": "thị",
+          "from": 825,
+          "to": 830
+        },
+        {
+          "text": "trường",
+          "from": 830,
+          "to": 837
+        },
+        {
+          "text": "như",
+          "from": 837,
+          "to": 844
+        }
+      ]
+    },
+    {
+      "from": 844,
+      "to": 897,
+      "words": [
+        {
+          "text": "Hàn",
+          "from": 844,
+          "to": 849
+        },
+        {
+          "text": "Quốc,",
+          "from": 849,
+          "to": 854
+        },
+        {
+          "text": "Đài",
+          "from": 869,
+          "to": 874
+        },
+        {
+          "text": "Loan",
+          "from": 874,
+          "to": 879
+        },
+        {
+          "text": "và",
+          "from": 879,
+          "to": 883
+        },
+        {
+          "text": "Ấn",
+          "from": 883,
+          "to": 887
+        },
+        {
+          "text": "Độ.",
+          "from": 887,
+          "to": 891
+        }
+      ]
+    },
+    {
+      "from": 908,
+      "to": 1025,
+      "words": [
+        {
+          "text": "Với",
+          "from": 908,
+          "to": 920
+        },
+        {
+          "text": "Việt",
+          "from": 920,
+          "to": 925
+        },
+        {
+          "text": "Nam,",
+          "from": 925,
+          "to": 932
+        },
+        {
+          "text": "áp",
+          "from": 943,
+          "to": 950
+        },
+        {
+          "text": "lực",
+          "from": 950,
+          "to": 954
+        },
+        {
+          "text": "không",
+          "from": 954,
+          "to": 962
+        },
+        {
+          "text": "chỉ",
+          "from": 962,
+          "to": 967
+        },
+        {
+          "text": "nằm",
+          "from": 967,
+          "to": 973
+        },
+        {
+          "text": "ở",
+          "from": 973,
+          "to": 977
+        },
+        {
+          "text": "thị",
+          "from": 977,
+          "to": 982
+        },
+        {
+          "text": "trường",
+          "from": 982,
+          "to": 988
+        },
+        {
+          "text": "chứng",
+          "from": 988,
+          "to": 992
+        },
+        {
+          "text": "khoán",
+          "from": 992,
+          "to": 1001
+        },
+        {
+          "text": "mà",
+          "from": 1001,
+          "to": 1019
+        },
+        {
+          "text": "còn",
+          "from": 1019,
+          "to": 1025
+        }
+      ]
+    },
+    {
+      "from": 1025,
+      "to": 1111,
+      "words": [
+        {
+          "text": "có",
+          "from": 1025,
+          "to": 1029
+        },
+        {
+          "text": "thể",
+          "from": 1029,
+          "to": 1033
+        },
+        {
+          "text": "lan",
+          "from": 1033,
+          "to": 1040
+        },
+        {
+          "text": "sang",
+          "from": 1040,
+          "to": 1046
+        },
+        {
+          "text": "tỷ",
+          "from": 1046,
+          "to": 1053
+        },
+        {
+          "text": "giá",
+          "from": 1053,
+          "to": 1060
+        },
+        {
+          "text": "và",
+          "from": 1060,
+          "to": 1065
+        },
+        {
+          "text": "chi",
+          "from": 1065,
+          "to": 1071
+        },
+        {
+          "text": "phí",
+          "from": 1071,
+          "to": 1077
+        },
+        {
+          "text": "huy",
+          "from": 1077,
+          "to": 1082
+        },
+        {
+          "text": "động",
+          "from": 1082,
+          "to": 1086
+        },
+        {
+          "text": "vốn",
+          "from": 1086,
+          "to": 1094
+        },
+        {
+          "text": "quốc",
+          "from": 1094,
+          "to": 1099
+        },
+        {
+          "text": "tế.",
+          "from": 1099,
+          "to": 1105
+        }
+      ]
+    },
+    {
+      "from": 1121,
+      "to": 1196,
+      "words": [
+        {
+          "text": "Tuy",
+          "from": 1121,
+          "to": 1133
+        },
+        {
+          "text": "nhiên,",
+          "from": 1133,
+          "to": 1139
+        },
+        {
+          "text": "không",
+          "from": 1148,
+          "to": 1157
+        },
+        {
+          "text": "phải",
+          "from": 1157,
+          "to": 1163
+        },
+        {
+          "text": "mọi",
+          "from": 1163,
+          "to": 1169
+        },
+        {
+          "text": "dòng",
+          "from": 1169,
+          "to": 1172
+        },
+        {
+          "text": "vốn",
+          "from": 1172,
+          "to": 1180
+        },
+        {
+          "text": "đều",
+          "from": 1180,
+          "to": 1186
+        },
+        {
+          "text": "rút",
+          "from": 1186,
+          "to": 1191
+        },
+        {
+          "text": "đi",
+          "from": 1191,
+          "to": 1196
+        }
+      ]
+    },
+    {
+      "from": 1196,
+      "to": 1225,
+      "words": [
+        {
+          "text": "chỉ",
+          "from": 1196,
+          "to": 1201
+        },
+        {
+          "text": "vì",
+          "from": 1201,
+          "to": 1204
+        },
+        {
+          "text": "Fed",
+          "from": 1204,
+          "to": 1208
+        },
+        {
+          "text": "tăng",
+          "from": 1208,
+          "to": 1214
+        },
+        {
+          "text": "lãi",
+          "from": 1214,
+          "to": 1219
+        },
+        {
+          "text": "suất.",
+          "from": 1219,
+          "to": 1225
+        }
+      ]
+    },
+    {
+      "from": 1225,
+      "to": 1322,
+      "words": [
+        {
+          "text": "Các",
+          "from": 1225,
+          "to": 1248
+        },
+        {
+          "text": "chuyên",
+          "from": 1248,
+          "to": 1253
+        },
+        {
+          "text": "gia",
+          "from": 1253,
+          "to": 1258
+        },
+        {
+          "text": "cũng",
+          "from": 1258,
+          "to": 1264
+        },
+        {
+          "text": "cho",
+          "from": 1264,
+          "to": 1267
+        },
+        {
+          "text": "rằng",
+          "from": 1267,
+          "to": 1273
+        },
+        {
+          "text": "Fed",
+          "from": 1273,
+          "to": 1283
+        },
+        {
+          "text": "sẽ",
+          "from": 1283,
+          "to": 1287
+        },
+        {
+          "text": "phải",
+          "from": 1287,
+          "to": 1292
+        },
+        {
+          "text": "cân",
+          "from": 1292,
+          "to": 1298
+        },
+        {
+          "text": "nhắc",
+          "from": 1298,
+          "to": 1303
+        },
+        {
+          "text": "giữa",
+          "from": 1303,
+          "to": 1310
+        },
+        {
+          "text": "kiểm",
+          "from": 1310,
+          "to": 1316
+        },
+        {
+          "text": "soát",
+          "from": 1316,
+          "to": 1322
+        }
+      ]
+    },
+    {
+      "from": 1322,
+      "to": 1404,
+      "words": [
+        {
+          "text": "lạm",
+          "from": 1322,
+          "to": 1328
+        },
+        {
+          "text": "phát",
+          "from": 1328,
+          "to": 1334
+        },
+        {
+          "text": "và",
+          "from": 1334,
+          "to": 1340
+        },
+        {
+          "text": "nguy",
+          "from": 1340,
+          "to": 1346
+        },
+        {
+          "text": "cơ",
+          "from": 1346,
+          "to": 1353
+        },
+        {
+          "text": "làm",
+          "from": 1353,
+          "to": 1360
+        },
+        {
+          "text": "suy",
+          "from": 1360,
+          "to": 1367
+        },
+        {
+          "text": "yếu",
+          "from": 1367,
+          "to": 1371
+        },
+        {
+          "text": "tăng",
+          "from": 1371,
+          "to": 1377
+        },
+        {
+          "text": "trưởng",
+          "from": 1377,
+          "to": 1383
+        },
+        {
+          "text": "kinh",
+          "from": 1383,
+          "to": 1389
+        },
+        {
+          "text": "tế",
+          "from": 1389,
+          "to": 1392
+        },
+        {
+          "text": "Mỹ.",
+          "from": 1392,
+          "to": 1398
+        }
+      ]
+    },
+    {
+      "from": 1417,
+      "to": 1503,
+      "words": [
+        {
+          "text": "Bài",
+          "from": 1417,
+          "to": 1429
+        },
+        {
+          "text": "toán",
+          "from": 1429,
+          "to": 1433
+        },
+        {
+          "text": "đặt",
+          "from": 1433,
+          "to": 1438
+        },
+        {
+          "text": "ra",
+          "from": 1438,
+          "to": 1443
+        },
+        {
+          "text": "là",
+          "from": 1443,
+          "to": 1448
+        },
+        {
+          "text": "nếu",
+          "from": 1448,
+          "to": 1453
+        },
+        {
+          "text": "mặt",
+          "from": 1453,
+          "to": 1458
+        },
+        {
+          "text": "bằng",
+          "from": 1458,
+          "to": 1464
+        },
+        {
+          "text": "lãi",
+          "from": 1464,
+          "to": 1469
+        },
+        {
+          "text": "suất",
+          "from": 1469,
+          "to": 1475
+        },
+        {
+          "text": "toàn",
+          "from": 1475,
+          "to": 1481
+        },
+        {
+          "text": "cầu",
+          "from": 1481,
+          "to": 1487
+        },
+        {
+          "text": "tiếp",
+          "from": 1487,
+          "to": 1493
+        },
+        {
+          "text": "tục",
+          "from": 1493,
+          "to": 1499
+        },
+        {
+          "text": "neo",
+          "from": 1499,
+          "to": 1503
+        }
+      ]
+    },
+    {
+      "from": 1503,
+      "to": 1611,
+      "words": [
+        {
+          "text": "cao,",
+          "from": 1503,
+          "to": 1513
+        },
+        {
+          "text": "Việt",
+          "from": 1513,
+          "to": 1530
+        },
+        {
+          "text": "Nam",
+          "from": 1530,
+          "to": 1537
+        },
+        {
+          "text": "sẽ",
+          "from": 1537,
+          "to": 1541
+        },
+        {
+          "text": "phải",
+          "from": 1541,
+          "to": 1546
+        },
+        {
+          "text": "làm",
+          "from": 1546,
+          "to": 1550
+        },
+        {
+          "text": "gì",
+          "from": 1550,
+          "to": 1555
+        },
+        {
+          "text": "để",
+          "from": 1555,
+          "to": 1559
+        },
+        {
+          "text": "giữ",
+          "from": 1559,
+          "to": 1565
+        },
+        {
+          "text": "ổn",
+          "from": 1565,
+          "to": 1571
+        },
+        {
+          "text": "định",
+          "from": 1571,
+          "to": 1575
+        },
+        {
+          "text": "tỷ",
+          "from": 1575,
+          "to": 1581
+        },
+        {
+          "text": "giá",
+          "from": 1581,
+          "to": 1588
+        },
+        {
+          "text": "mà",
+          "from": 1588,
+          "to": 1594
+        },
+        {
+          "text": "vẫn",
+          "from": 1594,
+          "to": 1600
+        },
+        {
+          "text": "duy",
+          "from": 1600,
+          "to": 1604
+        },
+        {
+          "text": "trì",
+          "from": 1604,
+          "to": 1611
+        }
+      ]
+    },
+    {
+      "from": 1611,
+      "to": 1651,
+      "words": [
+        {
+          "text": "dư",
+          "from": 1611,
+          "to": 1616
+        },
+        {
+          "text": "địa",
+          "from": 1616,
+          "to": 1621
+        },
+        {
+          "text": "hỗ",
+          "from": 1621,
+          "to": 1629
+        },
+        {
+          "text": "trợ",
+          "from": 1629,
+          "to": 1634
+        },
+        {
+          "text": "tăng",
+          "from": 1634,
+          "to": 1639
+        },
+        {
+          "text": "trưởng?",
+          "from": 1639,
+          "to": 1645
+        }
+      ]
+    }
+  ],
+  "alignmentMatchRatio": 0.9688034188034188
+}

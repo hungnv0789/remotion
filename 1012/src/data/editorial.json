@@ -1,0 +1,332 @@
+[
+  {
+    "id": "outflow",
+    "section": "VỐN NGOẠI / ÁP LỰC RÚT VỐN",
+    "segmentIndices": [
+      0,
+      1
+    ],
+    "text": "Gần 5 tỷ USD vốn ngoại đã rút ròng khỏi Việt Nam tính đến tháng 11. Và điều đáng lo là áp lực này có thể chưa dừng lại khi Fed phát tín hiệu tiếp tục thắt chặt tiền tệ.",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "GẦN 5 TỶ USD\nVỐN NGOẠI RÚT RÒNG",
+        "value": "~5 TỶ USD",
+        "label": "VIỆT NAM • TÍNH ĐẾN THÁNG 11",
+        "detail": "Áp lực dòng vốn có thể chưa dừng lại.",
+        "graphic": "flow",
+        "nodes": [
+          "VỐN NGOẠI",
+          "DỊCH CHUYỂN",
+          "Việt Nam",
+          "Thị trường",
+          "Áp lực"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "danger",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "Và điều đáng lo",
+        "title": "ÁP LỰC\nCÓ THỂ CÒN TIẾP DIỄN",
+        "value": "CHƯA DỪNG LẠI?",
+        "label": "FED PHÁT TÍN HIỆU THẮT CHẶT",
+        "detail": "Lãi suất Mỹ là một biến số cần theo dõi.",
+        "graphic": "bank",
+        "nodes": [
+          "FED",
+          "CHÍNH SÁCH TIỀN TỆ"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "danger",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  },
+  {
+    "id": "fed",
+    "section": "FED / TÍN HIỆU LÃI SUẤT",
+    "segmentIndices": [
+      2
+    ],
+    "text": "Fed vừa tăng lãi suất thêm 0,25 điểm phần trăm, đồng thời để ngỏ khả năng tiếp tục tăng trong năm 2027.",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "FED TĂNG THÊM\n0,25 ĐIỂM PHẦN TRĂM",
+        "value": "+0,25 ĐIỂM %",
+        "label": "MỨC TĂNG LÃI SUẤT",
+        "detail": "Phân biệt điểm phần trăm với phần trăm.",
+        "graphic": "bank",
+        "nodes": [
+          "FED",
+          "LÃI SUẤT MỸ"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "đồng thời",
+        "title": "ĐỂ NGỎ KHẢ NĂNG\nTIẾP TỤC TĂNG",
+        "value": "2027",
+        "label": "KHẢ NĂNG TIẾP TỤC TĂNG LÃI SUẤT",
+        "detail": "Một kịch bản cần quan sát, chưa phải điều chắc chắn.",
+        "graphic": "comparison",
+        "nodes": [
+          "LÃI SUẤT",
+          "THỜI ĐIỂM"
+        ],
+        "metrics": [
+          "CÓ THỂ TĂNG",
+          "2027"
+        ],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  },
+  {
+    "id": "dollar",
+    "section": "CƠ CHẾ / DÒNG VỐN DỊCH CHUYỂN",
+    "segmentIndices": [
+      3,
+      4
+    ],
+    "text": "Khi lãi suất Mỹ duy trì ở mức cao, trái phiếu và tài sản bằng USD trở nên hấp dẫn hơn, khiến dòng vốn có thể dịch chuyển khỏi các thị trường mới nổi.",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "LÃI SUẤT MỸ CAO\nTÀI SẢN USD HẤP DẪN?",
+        "value": "TÀI SẢN USD",
+        "label": "TRÁI PHIẾU VÀ TÀI SẢN BẰNG USD",
+        "detail": "Dòng vốn có thể ưu tiên những tài sản này hơn.",
+        "graphic": "comparison",
+        "nodes": [
+          "TRÁI PHIẾU",
+          "TÀI SẢN USD"
+        ],
+        "metrics": [
+          "LỢI SUẤT",
+          "SỨC HÚT"
+        ],
+        "values": [],
+        "tone": "teal",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "khiến dòng vốn",
+        "title": "VỐN CÓ THỂ RỜI\nTHỊ TRƯỜNG MỚI NỔI",
+        "value": "DỊCH CHUYỂN",
+        "label": "DÒNG VỐN PHẢN ỨNG VỚI LÃI SUẤT",
+        "detail": "Sơ đồ giải thích xu hướng, không phải dòng tiền cụ thể.",
+        "graphic": "flow",
+        "nodes": [
+          "THỊ TRƯỜNG",
+          "TÀI SẢN USD",
+          "Lãi suất",
+          "Lợi suất",
+          "Dòng vốn"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  },
+  {
+    "id": "asia",
+    "section": "CHÂU Á / XU HƯỚNG RÚT VỐN",
+    "segmentIndices": [
+      5
+    ],
+    "text": "Tại châu Á, xu hướng rút vốn đã xuất hiện ở nhiều thị trường như Hàn Quốc, Đài Loan và Ấn Độ.",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "KHÔNG CHỈ\nTHỊ TRƯỜNG VIỆT NAM",
+        "value": "CHÂU Á",
+        "label": "XU HƯỚNG XUẤT HIỆN Ở NHIỀU THỊ TRƯỜNG",
+        "detail": "Hàn Quốc, Đài Loan và Ấn Độ.",
+        "graphic": "globe",
+        "nodes": [
+          "Hàn Quốc",
+          "Đài Loan",
+          "Ấn Độ",
+          "Việt Nam"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "Hàn Quốc",
+        "title": "BA THỊ TRƯỜNG\nĐÁNG CHÚ Ý",
+        "value": "ÁP LỰC KHU VỰC",
+        "label": "HÀN QUỐC • ĐÀI LOAN • ẤN ĐỘ",
+        "detail": "Dòng vốn quốc tế có thể tác động trên diện rộng.",
+        "graphic": "cards",
+        "nodes": [
+          "Hàn Quốc",
+          "Đài Loan",
+          "Ấn Độ"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  },
+  {
+    "id": "vietnam",
+    "section": "VIỆT NAM / BA KÊNH TÁC ĐỘNG",
+    "segmentIndices": [
+      6,
+      7
+    ],
+    "text": "Với Việt Nam, áp lực không chỉ nằm ở thị trường chứng khoán mà còn có thể lan sang tỷ giá và chi phí huy động vốn quốc tế.",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "ÁP LỰC KHÔNG CHỈ\nỞ CHỨNG KHOÁN",
+        "value": "VIỆT NAM",
+        "label": "CÁC KÊNH TÁC ĐỘNG CẦN THEO DÕI",
+        "detail": "Từ thị trường cổ phiếu đến tỷ giá và nguồn vốn.",
+        "graphic": "cards",
+        "nodes": [
+          "Thị trường chứng khoán",
+          "Tỷ giá",
+          "Chi phí vốn quốc tế"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "mà còn",
+        "title": "TỶ GIÁ VÀ CHI PHÍ\nHUY ĐỘNG VỐN QUỐC TẾ",
+        "value": "TỶ GIÁ • VỐN",
+        "label": "ÁP LỰC CÓ THỂ LAN SANG",
+        "detail": "Chi phí tiếp cận vốn quốc tế là một điểm cần chú ý.",
+        "graphic": "flow",
+        "nodes": [
+          "DÒNG VỐN",
+          "VIỆT NAM",
+          "Chứng khoán",
+          "Tỷ giá",
+          "Chi phí vốn"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "danger",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  },
+  {
+    "id": "balance",
+    "section": "GÓC NHÌN / KHÔNG CHỈ CÓ LÃI SUẤT",
+    "segmentIndices": [
+      8,
+      9,
+      10
+    ],
+    "text": "Tuy nhiên, không phải mọi dòng vốn đều rút đi chỉ vì Fed tăng lãi suất. Các chuyên gia cũng cho rằng Fed sẽ phải cân nhắc giữa kiểm soát lạm phát và nguy cơ làm suy yếu tăng trưởng kinh tế Mỹ.",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "KHÔNG PHẢI MỌI\nDÒNG VỐN ĐỀU RÚT ĐI",
+        "value": "KHÔNG TUYỆT ĐỐI",
+        "label": "FED TĂNG LÃI SUẤT KHÔNG PHẢI YẾU TỐ DUY NHẤT",
+        "detail": "Cần nhìn cả bối cảnh và những yếu tố khác.",
+        "graphic": "comparison",
+        "nodes": [
+          "LÃI SUẤT",
+          "DÒNG VỐN"
+        ],
+        "metrics": [
+          "MỘT YẾU TỐ",
+          "NHIỀU BIẾN SỐ"
+        ],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "Các chuyên gia",
+        "title": "FED PHẢI CÂN NHẮC\nHAI PHÍA CỦA BÀI TOÁN",
+        "value": "LẠM PHÁT ↔ TĂNG TRƯỞNG",
+        "label": "KIỂM SOÁT GIÁ VÀ RỦI RO KINH TẾ",
+        "detail": "Thắt chặt có thể làm suy yếu tăng trưởng kinh tế Mỹ.",
+        "graphic": "comparison",
+        "nodes": [
+          "LẠM PHÁT",
+          "TĂNG TRƯỞNG"
+        ],
+        "metrics": [
+          "KIỂM SOÁT",
+          "RỦI RO GIẢM"
+        ],
+        "values": [],
+        "tone": "teal",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  },
+  {
+    "id": "closing",
+    "section": "BÀI TOÁN / CÂN BẰNG CHÍNH SÁCH",
+    "segmentIndices": [
+      11,
+      12
+    ],
+    "text": "Bài toán đặt ra là nếu mặt bằng lãi suất toàn cầu tiếp tục neo cao, Việt Nam sẽ phải làm gì để giữ ổn định tỷ giá mà vẫn duy trì dư địa hỗ trợ tăng trưởng?",
+    "shots": [
+      {
+        "anchor": "",
+        "title": "NẾU LÃI SUẤT TOÀN CẦU\nTIẾP TỤC NEO CAO?",
+        "value": "NEO CAO?",
+        "label": "KỊCH BẢN CẦN ĐƯỢC TÍNH ĐẾN",
+        "detail": "Việt Nam cần cân bằng ổn định với tăng trưởng.",
+        "graphic": "globe",
+        "nodes": [
+          "Lãi suất",
+          "Dòng vốn",
+          "Tỷ giá",
+          "Tăng trưởng"
+        ],
+        "metrics": [],
+        "values": [],
+        "tone": "accent",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      },
+      {
+        "anchor": "Việt Nam sẽ",
+        "title": "ỔN ĐỊNH TỶ GIÁ\nHỖ TRỢ TĂNG TRƯỞNG?",
+        "value": "CÂN BẰNG THẾ NÀO?",
+        "label": "BÀI TOÁN ĐẶT RA CHO VIỆT NAM",
+        "detail": "Giữ ổn định tỷ giá và duy trì dư địa hỗ trợ tăng trưởng.",
+        "graphic": "comparison",
+        "nodes": [
+          "TỶ GIÁ",
+          "TĂNG TRƯỞNG"
+        ],
+        "metrics": [
+          "ỔN ĐỊNH",
+          "HỖ TRỢ"
+        ],
+        "values": [],
+        "tone": "teal",
+        "note": "SƠ ĐỒ MINH HỌA • KHÔNG PHẢI PHÂN BỔ VỐN THỰC TẾ"
+      }
+    ]
+  }
+]

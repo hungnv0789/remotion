@@ -1,0 +1,22 @@
+[
+  {
+    "path": "audio/1012/1012.mp3",
+    "bytes": 626564,
+    "sha256": "85efb67e16ced2f4daa9d8eea6f83703ce17fc1d24baea237add8a2ff9d4bc8f"
+  },
+  {
+    "path": "audio/1012/finance-news.wav",
+    "bytes": 5693216,
+    "sha256": "25a271a1da65b242175266394490451bdaa361568d8a04cd0d9d7e46896f398e"
+  },
+  {
+    "path": "audio/1012/production-manifest.json",
+    "bytes": 659,
+    "sha256": "28bced42e79c3618a26808bdf9ca351b5d50391fb23a370413a6d2c4dbd57a01"
+  },
+  {
+    "path": "audio/1012/voiceover.wav",
+    "bytes": 5597250,
+    "sha256": "c6f4f22c929c843cb27552c808de1587ebc7d51514cbb5b48e60f1bcf32b07f2"
+  }
+]

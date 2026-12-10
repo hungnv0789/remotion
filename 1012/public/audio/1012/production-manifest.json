@@ -1,0 +1,27 @@
+{
+  "sourceSha256": "85efb67e16ced2f4daa9d8eea6f83703ce17fc1d24baea237add8a2ff9d4bc8f",
+  "source": "1012.mp3",
+  "policy": "Original recording copied byte for byte; no TTS, no speed change.",
+  "sampleRate": 48000,
+  "durationSeconds": 58.303875,
+  "musicOrigin": "Original procedural synthesis; no third-party recordings or samples.",
+  "musicVolume": 0.0452880386145699,
+  "musicTargetBelowVoiceDb": -30,
+  "activeVoiceRms": 0.08498234215951815,
+  "rawMusicMonoRms": 0.07485928588500844,
+  "alignmentRatios": [
+    0.9375,
+    0.875,
+    0.8444444444444444,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9375,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,1255 @@
+{
+  "sourceSha256": "85efb67e16ced2f4daa9d8eea6f83703ce17fc1d24baea237add8a2ff9d4bc8f",
+  "duration": 58.303875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.32,
+      "text": "Gần 5 tỷ USD vốn ngoại đã rút dòng khỏi Việt Nam tính đến tháng 11.",
+      "words": [
+        {
+          "text": "Gần",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "5",
+          "start": 0.22,
+          "end": 0.38
+        },
+        {
+          "text": "tỷ",
+          "start": 0.38,
+          "end": 0.56
+        },
+        {
+          "text": "USD",
+          "start": 0.56,
+          "end": 0.82
+        },
+        {
+          "text": "vốn",
+          "start": 0.82,
+          "end": 1.1
+        },
+        {
+          "text": "ngoại",
+          "start": 1.1,
+          "end": 1.32
+        },
+        {
+          "text": "đã",
+          "start": 1.32,
+          "end": 1.5
+        },
+        {
+          "text": "rút",
+          "start": 1.5,
+          "end": 1.7
+        },
+        {
+          "text": "dòng",
+          "start": 1.7,
+          "end": 1.9
+        },
+        {
+          "text": "khỏi",
+          "start": 1.9,
+          "end": 2.12
+        },
+        {
+          "text": "Việt",
+          "start": 2.12,
+          "end": 2.28
+        },
+        {
+          "text": "Nam",
+          "start": 2.28,
+          "end": 2.48
+        },
+        {
+          "text": "tính",
+          "start": 2.48,
+          "end": 2.76
+        },
+        {
+          "text": "đến",
+          "start": 2.76,
+          "end": 2.92
+        },
+        {
+          "text": "tháng",
+          "start": 2.92,
+          "end": 3.06
+        },
+        {
+          "text": "11.",
+          "start": 3.06,
+          "end": 3.32
+        }
+      ],
+      "reviewedText": "Gần 5 tỷ USD vốn ngoại đã rút ròng khỏi Việt Nam tính đến tháng 11."
+    },
+    {
+      "start": 4.0,
+      "end": 8.62,
+      "text": "Và điều đáng lo là áp lực này có thể chưa dừng lại khi phép phát tí nhiệm tiếp tục thắt chặt tiền tệ.",
+      "words": [
+        {
+          "text": "Và",
+          "start": 4.0,
+          "end": 4.36
+        },
+        {
+          "text": "điều",
+          "start": 4.36,
+          "end": 4.52
+        },
+        {
+          "text": "đáng",
+          "start": 4.52,
+          "end": 4.72
+        },
+        {
+          "text": "lo",
+          "start": 4.72,
+          "end": 4.92
+        },
+        {
+          "text": "là",
+          "start": 4.92,
+          "end": 5.1
+        },
+        {
+          "text": "áp",
+          "start": 5.1,
+          "end": 5.24
+        },
+        {
+          "text": "lực",
+          "start": 5.24,
+          "end": 5.34
+        },
+        {
+          "text": "này",
+          "start": 5.34,
+          "end": 5.54
+        },
+        {
+          "text": "có",
+          "start": 5.54,
+          "end": 5.76
+        },
+        {
+          "text": "thể",
+          "start": 5.76,
+          "end": 5.88
+        },
+        {
+          "text": "chưa",
+          "start": 5.88,
+          "end": 6.1
+        },
+        {
+          "text": "dừng",
+          "start": 6.1,
+          "end": 6.32
+        },
+        {
+          "text": "lại",
+          "start": 6.32,
+          "end": 6.52
+        },
+        {
+          "text": "khi",
+          "start": 6.52,
+          "end": 6.76
+        },
+        {
+          "text": "phép",
+          "start": 6.76,
+          "end": 6.94
+        },
+        {
+          "text": "phát",
+          "start": 6.94,
+          "end": 7.14
+        },
+        {
+          "text": "tí",
+          "start": 7.14,
+          "end": 7.28
+        },
+        {
+          "text": "nhiệm",
+          "start": 7.28,
+          "end": 7.5
+        },
+        {
+          "text": "tiếp",
+          "start": 7.5,
+          "end": 7.76
+        },
+        {
+          "text": "tục",
+          "start": 7.76,
+          "end": 7.94
+        },
+        {
+          "text": "thắt",
+          "start": 7.94,
+          "end": 8.14
+        },
+        {
+          "text": "chặt",
+          "start": 8.14,
+          "end": 8.28
+        },
+        {
+          "text": "tiền",
+          "start": 8.28,
+          "end": 8.46
+        },
+        {
+          "text": "tệ.",
+          "start": 8.46,
+          "end": 8.62
+        }
+      ],
+      "reviewedText": "Và điều đáng lo là áp lực này có thể chưa dừng lại khi Fed phát tín hiệu tiếp tục thắt chặt tiền tệ."
+    },
+    {
+      "start": 9.72,
+      "end": 15.96,
+      "text": "Phép vừa tăng lãi suất thêm 0,25 điểm phần trăm, đồng thời điển ngỏ khả năng tiếp tục tăng trong năm 2027.",
+      "words": [
+        {
+          "text": "Phép",
+          "start": 9.72,
+          "end": 10.08
+        },
+        {
+          "text": "vừa",
+          "start": 10.08,
+          "end": 10.3
+        },
+        {
+          "text": "tăng",
+          "start": 10.3,
+          "end": 10.48
+        },
+        {
+          "text": "lãi",
+          "start": 10.48,
+          "end": 10.66
+        },
+        {
+          "text": "suất",
+          "start": 10.66,
+          "end": 10.82
+        },
+        {
+          "text": "thêm",
+          "start": 10.82,
+          "end": 11.08
+        },
+        {
+          "text": "0",
+          "start": 11.08,
+          "end": 11.32
+        },
+        {
+          "text": ",25",
+          "start": 11.32,
+          "end": 11.96
+        },
+        {
+          "text": "điểm",
+          "start": 11.96,
+          "end": 12.18
+        },
+        {
+          "text": "phần",
+          "start": 12.18,
+          "end": 12.36
+        },
+        {
+          "text": "trăm,",
+          "start": 12.36,
+          "end": 12.58
+        },
+        {
+          "text": "đồng",
+          "start": 12.92,
+          "end": 13.24
+        },
+        {
+          "text": "thời",
+          "start": 13.24,
+          "end": 13.4
+        },
+        {
+          "text": "điển",
+          "start": 13.4,
+          "end": 13.64
+        },
+        {
+          "text": "ngỏ",
+          "start": 13.64,
+          "end": 13.78
+        },
+        {
+          "text": "khả",
+          "start": 13.78,
+          "end": 14.02
+        },
+        {
+          "text": "năng",
+          "start": 14.02,
+          "end": 14.14
+        },
+        {
+          "text": "tiếp",
+          "start": 14.14,
+          "end": 14.32
+        },
+        {
+          "text": "tục",
+          "start": 14.32,
+          "end": 14.5
+        },
+        {
+          "text": "tăng",
+          "start": 14.5,
+          "end": 14.72
+        },
+        {
+          "text": "trong",
+          "start": 14.72,
+          "end": 14.88
+        },
+        {
+          "text": "năm",
+          "start": 14.88,
+          "end": 15.04
+        },
+        {
+          "text": "2027.",
+          "start": 15.04,
+          "end": 15.96
+        }
+      ],
+      "reviewedText": "Fed vừa tăng lãi suất thêm 0,25 điểm phần trăm, đồng thời để ngỏ khả năng tiếp tục tăng trong năm 2027."
+    },
+    {
+      "start": 16.64,
+      "end": 21.26,
+      "text": "Khi lãi suất Mỹ duy trì ở mức cao, trái phiếu và tài sản bằng USD trở nên hấp dẫn hơn,",
+      "words": [
+        {
+          "text": "Khi",
+          "start": 16.64,
+          "end": 17.0
+        },
+        {
+          "text": "lãi",
+          "start": 17.0,
+          "end": 17.16
+        },
+        {
+          "text": "suất",
+          "start": 17.16,
+          "end": 17.32
+        },
+        {
+          "text": "Mỹ",
+          "start": 17.32,
+          "end": 17.48
+        },
+        {
+          "text": "duy",
+          "start": 17.48,
+          "end": 17.64
+        },
+        {
+          "text": "trì",
+          "start": 17.64,
+          "end": 17.82
+        },
+        {
+          "text": "ở",
+          "start": 17.82,
+          "end": 17.94
+        },
+        {
+          "text": "mức",
+          "start": 17.94,
+          "end": 18.1
+        },
+        {
+          "text": "cao,",
+          "start": 18.1,
+          "end": 18.38
+        },
+        {
+          "text": "trái",
+          "start": 18.78,
+          "end": 18.96
+        },
+        {
+          "text": "phiếu",
+          "start": 18.96,
+          "end": 19.2
+        },
+        {
+          "text": "và",
+          "start": 19.2,
+          "end": 19.34
+        },
+        {
+          "text": "tài",
+          "start": 19.34,
+          "end": 19.52
+        },
+        {
+          "text": "sản",
+          "start": 19.52,
+          "end": 19.76
+        },
+        {
+          "text": "bằng",
+          "start": 19.76,
+          "end": 19.96
+        },
+        {
+          "text": "USD",
+          "start": 19.96,
+          "end": 20.26
+        },
+        {
+          "text": "trở",
+          "start": 20.26,
+          "end": 20.56
+        },
+        {
+          "text": "nên",
+          "start": 20.56,
+          "end": 20.68
+        },
+        {
+          "text": "hấp",
+          "start": 20.68,
+          "end": 20.88
+        },
+        {
+          "text": "dẫn",
+          "start": 20.88,
+          "end": 21.04
+        },
+        {
+          "text": "hơn,",
+          "start": 21.04,
+          "end": 21.26
+        }
+      ],
+      "reviewedText": "Khi lãi suất Mỹ duy trì ở mức cao, trái phiếu và tài sản bằng USD trở nên hấp dẫn hơn,"
+    },
+    {
+      "start": 21.76,
+      "end": 24.02,
+      "text": "khiến dòng vốn có thể dịch chuyển khỏi các thị trường mới nổi.",
+      "words": [
+        {
+          "text": "khiến",
+          "start": 21.76,
+          "end": 21.92
+        },
+        {
+          "text": "dòng",
+          "start": 21.92,
+          "end": 22.06
+        },
+        {
+          "text": "vốn",
+          "start": 22.06,
+          "end": 22.28
+        },
+        {
+          "text": "có",
+          "start": 22.28,
+          "end": 22.44
+        },
+        {
+          "text": "thể",
+          "start": 22.44,
+          "end": 22.56
+        },
+        {
+          "text": "dịch",
+          "start": 22.56,
+          "end": 22.76
+        },
+        {
+          "text": "chuyển",
+          "start": 22.76,
+          "end": 22.96
+        },
+        {
+          "text": "khỏi",
+          "start": 22.96,
+          "end": 23.2
+        },
+        {
+          "text": "các",
+          "start": 23.2,
+          "end": 23.36
+        },
+        {
+          "text": "thị",
+          "start": 23.36,
+          "end": 23.5
+        },
+        {
+          "text": "trường",
+          "start": 23.5,
+          "end": 23.68
+        },
+        {
+          "text": "mới",
+          "start": 23.68,
+          "end": 23.82
+        },
+        {
+          "text": "nổi.",
+          "start": 23.82,
+          "end": 24.02
+        }
+      ],
+      "reviewedText": "khiến dòng vốn có thể dịch chuyển khỏi các thị trường mới nổi."
+    },
+    {
+      "start": 24.66,
+      "end": 29.5,
+      "text": "Tại châu Á, xu hướng rút vốn đã xuất hiện ở nhiều thị trường như Hàn Quốc, Đài Loan và Ấn Độ.",
+      "words": [
+        {
+          "text": "Tại",
+          "start": 24.66,
+          "end": 24.96
+        },
+        {
+          "text": "châu",
+          "start": 24.96,
+          "end": 25.12
+        },
+        {
+          "text": "Á,",
+          "start": 25.12,
+          "end": 25.26
+        },
+        {
+          "text": "xu",
+          "start": 25.76,
+          "end": 25.88
+        },
+        {
+          "text": "hướng",
+          "start": 25.88,
+          "end": 26.06
+        },
+        {
+          "text": "rút",
+          "start": 26.06,
+          "end": 26.2
+        },
+        {
+          "text": "vốn",
+          "start": 26.2,
+          "end": 26.46
+        },
+        {
+          "text": "đã",
+          "start": 26.46,
+          "end": 26.58
+        },
+        {
+          "text": "xuất",
+          "start": 26.58,
+          "end": 26.76
+        },
+        {
+          "text": "hiện",
+          "start": 26.76,
+          "end": 26.9
+        },
+        {
+          "text": "ở",
+          "start": 26.9,
+          "end": 27.1
+        },
+        {
+          "text": "nhiều",
+          "start": 27.1,
+          "end": 27.3
+        },
+        {
+          "text": "thị",
+          "start": 27.3,
+          "end": 27.46
+        },
+        {
+          "text": "trường",
+          "start": 27.46,
+          "end": 27.7
+        },
+        {
+          "text": "như",
+          "start": 27.7,
+          "end": 27.92
+        },
+        {
+          "text": "Hàn",
+          "start": 27.92,
+          "end": 28.1
+        },
+        {
+          "text": "Quốc,",
+          "start": 28.1,
+          "end": 28.26
+        },
+        {
+          "text": "Đài",
+          "start": 28.76,
+          "end": 28.92
+        },
+        {
+          "text": "Loan",
+          "start": 28.92,
+          "end": 29.1
+        },
+        {
+          "text": "và",
+          "start": 29.1,
+          "end": 29.24
+        },
+        {
+          "text": "Ấn",
+          "start": 29.24,
+          "end": 29.36
+        },
+        {
+          "text": "Độ.",
+          "start": 29.36,
+          "end": 29.5
+        }
+      ],
+      "reviewedText": "Tại châu Á, xu hướng rút vốn đã xuất hiện ở nhiều thị trường như Hàn Quốc, Đài Loan và Ấn Độ."
+    },
+    {
+      "start": 30.08,
+      "end": 33.18,
+      "text": "Với Việt Nam, áp lực không chỉ nằm ở thị trường chứng khoán",
+      "words": [
+        {
+          "text": "Với",
+          "start": 30.08,
+          "end": 30.48
+        },
+        {
+          "text": "Việt",
+          "start": 30.48,
+          "end": 30.64
+        },
+        {
+          "text": "Nam,",
+          "start": 30.64,
+          "end": 30.86
+        },
+        {
+          "text": "áp",
+          "start": 31.22,
+          "end": 31.48
+        },
+        {
+          "text": "lực",
+          "start": 31.48,
+          "end": 31.6
+        },
+        {
+          "text": "không",
+          "start": 31.6,
+          "end": 31.86
+        },
+        {
+          "text": "chỉ",
+          "start": 31.86,
+          "end": 32.02
+        },
+        {
+          "text": "nằm",
+          "start": 32.02,
+          "end": 32.24
+        },
+        {
+          "text": "ở",
+          "start": 32.24,
+          "end": 32.36
+        },
+        {
+          "text": "thị",
+          "start": 32.36,
+          "end": 32.52
+        },
+        {
+          "text": "trường",
+          "start": 32.52,
+          "end": 32.72
+        },
+        {
+          "text": "chứng",
+          "start": 32.72,
+          "end": 32.88
+        },
+        {
+          "text": "khoán",
+          "start": 32.88,
+          "end": 33.18
+        }
+      ],
+      "reviewedText": "Với Việt Nam, áp lực không chỉ nằm ở thị trường chứng khoán"
+    },
+    {
+      "start": 33.18,
+      "end": 36.62,
+      "text": "mà còn có thể lan sang tỷ giá và chi phí huy động vốn quốc tế",
+      "words": [
+        {
+          "text": "mà",
+          "start": 33.18,
+          "end": 33.78
+        },
+        {
+          "text": "còn",
+          "start": 33.78,
+          "end": 33.98
+        },
+        {
+          "text": "có",
+          "start": 33.98,
+          "end": 34.1
+        },
+        {
+          "text": "thể",
+          "start": 34.1,
+          "end": 34.22
+        },
+        {
+          "text": "lan",
+          "start": 34.22,
+          "end": 34.46
+        },
+        {
+          "text": "sang",
+          "start": 34.46,
+          "end": 34.68
+        },
+        {
+          "text": "tỷ",
+          "start": 34.68,
+          "end": 34.9
+        },
+        {
+          "text": "giá",
+          "start": 34.9,
+          "end": 35.14
+        },
+        {
+          "text": "và",
+          "start": 35.14,
+          "end": 35.3
+        },
+        {
+          "text": "chi",
+          "start": 35.3,
+          "end": 35.5
+        },
+        {
+          "text": "phí",
+          "start": 35.5,
+          "end": 35.7
+        },
+        {
+          "text": "huy",
+          "start": 35.7,
+          "end": 35.86
+        },
+        {
+          "text": "động",
+          "start": 35.86,
+          "end": 36.0
+        },
+        {
+          "text": "vốn",
+          "start": 36.0,
+          "end": 36.26
+        },
+        {
+          "text": "quốc",
+          "start": 36.26,
+          "end": 36.44
+        },
+        {
+          "text": "tế",
+          "start": 36.44,
+          "end": 36.62
+        }
+      ],
+      "reviewedText": "mà còn có thể lan sang tỷ giá và chi phí huy động vốn quốc tế."
+    },
+    {
+      "start": 37.16,
+      "end": 40.64,
+      "text": "Tuy nhiên, không phải mọi dòng vốn đều rút đi chỉ vì Fed tăng lãi suất",
+      "words": [
+        {
+          "text": "Tuy",
+          "start": 37.16,
+          "end": 37.56
+        },
+        {
+          "text": "nhiên,",
+          "start": 37.56,
+          "end": 37.76
+        },
+        {
+          "text": "không",
+          "start": 38.06,
+          "end": 38.38
+        },
+        {
+          "text": "phải",
+          "start": 38.38,
+          "end": 38.56
+        },
+        {
+          "text": "mọi",
+          "start": 38.56,
+          "end": 38.78
+        },
+        {
+          "text": "dòng",
+          "start": 38.78,
+          "end": 38.88
+        },
+        {
+          "text": "vốn",
+          "start": 38.88,
+          "end": 39.14
+        },
+        {
+          "text": "đều",
+          "start": 39.14,
+          "end": 39.34
+        },
+        {
+          "text": "rút",
+          "start": 39.34,
+          "end": 39.5
+        },
+        {
+          "text": "đi",
+          "start": 39.5,
+          "end": 39.66
+        },
+        {
+          "text": "chỉ",
+          "start": 39.66,
+          "end": 39.82
+        },
+        {
+          "text": "vì",
+          "start": 39.82,
+          "end": 39.94
+        },
+        {
+          "text": "Fed",
+          "start": 39.94,
+          "end": 40.08
+        },
+        {
+          "text": "tăng",
+          "start": 40.08,
+          "end": 40.28
+        },
+        {
+          "text": "lãi",
+          "start": 40.28,
+          "end": 40.44
+        },
+        {
+          "text": "suất",
+          "start": 40.44,
+          "end": 40.64
+        }
+      ],
+      "reviewedText": "Tuy nhiên, không phải mọi dòng vốn đều rút đi chỉ vì Fed tăng lãi suất."
+    },
+    {
+      "start": 40.64,
+      "end": 44.26,
+      "text": "Các chuyên gia cũng cho rằng Fed sẽ phải cân nhắc giữa kiểm soát lạng phát",
+      "words": [
+        {
+          "text": "Các",
+          "start": 40.64,
+          "end": 41.4
+        },
+        {
+          "text": "chuyên",
+          "start": 41.4,
+          "end": 41.56
+        },
+        {
+          "text": "gia",
+          "start": 41.56,
+          "end": 41.72
+        },
+        {
+          "text": "cũng",
+          "start": 41.72,
+          "end": 41.92
+        },
+        {
+          "text": "cho",
+          "start": 41.92,
+          "end": 42.04
+        },
+        {
+          "text": "rằng",
+          "start": 42.04,
+          "end": 42.24
+        },
+        {
+          "text": "Fed",
+          "start": 42.24,
+          "end": 42.56
+        },
+        {
+          "text": "sẽ",
+          "start": 42.56,
+          "end": 42.7
+        },
+        {
+          "text": "phải",
+          "start": 42.7,
+          "end": 42.86
+        },
+        {
+          "text": "cân",
+          "start": 42.86,
+          "end": 43.08
+        },
+        {
+          "text": "nhắc",
+          "start": 43.08,
+          "end": 43.24
+        },
+        {
+          "text": "giữa",
+          "start": 43.24,
+          "end": 43.46
+        },
+        {
+          "text": "kiểm",
+          "start": 43.46,
+          "end": 43.66
+        },
+        {
+          "text": "soát",
+          "start": 43.66,
+          "end": 43.88
+        },
+        {
+          "text": "lạng",
+          "start": 43.88,
+          "end": 44.06
+        },
+        {
+          "text": "phát",
+          "start": 44.06,
+          "end": 44.26
+        }
+      ],
+      "reviewedText": "Các chuyên gia cũng cho rằng Fed sẽ phải cân nhắc giữa kiểm soát lạm phát"
+    },
+    {
+      "start": 44.26,
+      "end": 46.4,
+      "text": "và nguy cơ làm suy yếu tăng trưởng kinh tế Mỹ",
+      "words": [
+        {
+          "text": "và",
+          "start": 44.26,
+          "end": 44.48
+        },
+        {
+          "text": "nguy",
+          "start": 44.48,
+          "end": 44.68
+        },
+        {
+          "text": "cơ",
+          "start": 44.68,
+          "end": 44.9
+        },
+        {
+          "text": "làm",
+          "start": 44.9,
+          "end": 45.12
+        },
+        {
+          "text": "suy",
+          "start": 45.12,
+          "end": 45.36
+        },
+        {
+          "text": "yếu",
+          "start": 45.36,
+          "end": 45.5
+        },
+        {
+          "text": "tăng",
+          "start": 45.5,
+          "end": 45.7
+        },
+        {
+          "text": "trưởng",
+          "start": 45.7,
+          "end": 45.9
+        },
+        {
+          "text": "kinh",
+          "start": 45.9,
+          "end": 46.1
+        },
+        {
+          "text": "tế",
+          "start": 46.1,
+          "end": 46.2
+        },
+        {
+          "text": "Mỹ",
+          "start": 46.2,
+          "end": 46.4
+        }
+      ],
+      "reviewedText": "và nguy cơ làm suy yếu tăng trưởng kinh tế Mỹ."
+    },
+    {
+      "start": 47.02,
+      "end": 50.24,
+      "text": "Bài toán đặt ra là nếu mặt bằng lãi suất toàn cầu tiếp tục neo cao",
+      "words": [
+        {
+          "text": "Bài",
+          "start": 47.02,
+          "end": 47.42
+        },
+        {
+          "text": "toán",
+          "start": 47.42,
+          "end": 47.58
+        },
+        {
+          "text": "đặt",
+          "start": 47.58,
+          "end": 47.74
+        },
+        {
+          "text": "ra",
+          "start": 47.74,
+          "end": 47.9
+        },
+        {
+          "text": "là",
+          "start": 47.9,
+          "end": 48.06
+        },
+        {
+          "text": "nếu",
+          "start": 48.06,
+          "end": 48.24
+        },
+        {
+          "text": "mặt",
+          "start": 48.24,
+          "end": 48.4
+        },
+        {
+          "text": "bằng",
+          "start": 48.4,
+          "end": 48.6
+        },
+        {
+          "text": "lãi",
+          "start": 48.6,
+          "end": 48.78
+        },
+        {
+          "text": "suất",
+          "start": 48.78,
+          "end": 48.96
+        },
+        {
+          "text": "toàn",
+          "start": 48.96,
+          "end": 49.18
+        },
+        {
+          "text": "cầu",
+          "start": 49.18,
+          "end": 49.38
+        },
+        {
+          "text": "tiếp",
+          "start": 49.38,
+          "end": 49.58
+        },
+        {
+          "text": "tục",
+          "start": 49.58,
+          "end": 49.76
+        },
+        {
+          "text": "neo",
+          "start": 49.76,
+          "end": 49.9
+        },
+        {
+          "text": "cao",
+          "start": 49.9,
+          "end": 50.24
+        }
+      ],
+      "reviewedText": "Bài toán đặt ra là nếu mặt bằng lãi suất toàn cầu tiếp tục neo cao,"
+    },
+    {
+      "start": 50.24,
+      "end": 54.62,
+      "text": "Việt Nam sẽ phải làm gì để giữ ổn định tỷ giá mà vẫn duy trì dư địa hỗ trợ tăng trưởng",
+      "words": [
+        {
+          "text": "Việt",
+          "start": 50.24,
+          "end": 50.8
+        },
+        {
+          "text": "Nam",
+          "start": 50.8,
+          "end": 51.02
+        },
+        {
+          "text": "sẽ",
+          "start": 51.02,
+          "end": 51.18
+        },
+        {
+          "text": "phải",
+          "start": 51.18,
+          "end": 51.32
+        },
+        {
+          "text": "làm",
+          "start": 51.32,
+          "end": 51.48
+        },
+        {
+          "text": "gì",
+          "start": 51.48,
+          "end": 51.62
+        },
+        {
+          "text": "để",
+          "start": 51.62,
+          "end": 51.76
+        },
+        {
+          "text": "giữ",
+          "start": 51.76,
+          "end": 51.96
+        },
+        {
+          "text": "ổn",
+          "start": 51.96,
+          "end": 52.18
+        },
+        {
+          "text": "định",
+          "start": 52.18,
+          "end": 52.3
+        },
+        {
+          "text": "tỷ",
+          "start": 52.3,
+          "end": 52.5
+        },
+        {
+          "text": "giá",
+          "start": 52.5,
+          "end": 52.74
+        },
+        {
+          "text": "mà",
+          "start": 52.74,
+          "end": 52.92
+        },
+        {
+          "text": "vẫn",
+          "start": 52.92,
+          "end": 53.12
+        },
+        {
+          "text": "duy",
+          "start": 53.12,
+          "end": 53.28
+        },
+        {
+          "text": "trì",
+          "start": 53.28,
+          "end": 53.5
+        },
+        {
+          "text": "dư",
+          "start": 53.5,
+          "end": 53.66
+        },
+        {
+          "text": "địa",
+          "start": 53.66,
+          "end": 53.84
+        },
+        {
+          "text": "hỗ",
+          "start": 53.84,
+          "end": 54.1
+        },
+        {
+          "text": "trợ",
+          "start": 54.1,
+          "end": 54.26
+        },
+        {
+          "text": "tăng",
+          "start": 54.26,
+          "end": 54.42
+        },
+        {
+          "text": "trưởng",
+          "start": 54.42,
+          "end": 54.62
+        }
+      ],
+      "reviewedText": "Việt Nam sẽ phải làm gì để giữ ổn định tỷ giá mà vẫn duy trì dư địa hỗ trợ tăng trưởng?"
+    }
+  ]
+}
